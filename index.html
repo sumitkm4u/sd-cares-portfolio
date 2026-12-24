@@ -3,230 +3,419 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SD Cares Enterprises — Web Development, E-Commerce, Custom Portals & AI Automation</title>
-  <meta name="description" content="Portfolio of SD Cares Enterprises: Shopify, WordPress, PrestaShop, Custom SaaS/CRMs, Educational LMS Portals, and WhatsApp/n8n Automation (GoProSms)." />
+  <title>SD Cares Enterprises | Web Development, E-Commerce &amp; Automation Agency</title>
+  <meta name="description" content="SD Cares Enterprises builds high-converting Shopify stores, WordPress websites, PrestaShop marketplaces, custom SaaS/CRM portals, and WhatsApp/n8n automations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b1020;
-      --card: #121a30;
-      --card-hover: #182341;
-      --border: #243154;
-      --text: #eef2ff;
-      --muted: #9aa7c7;
-      --accent: #3b82f6;
-      --accent-2: #10b981;
-      --pill: #1b2746;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --ink-soft: #475569;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.12);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top right, #162347 0%, var(--bg) 55%);
-      color: var(--text);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 
-    /* Nav */
+    /* Header */
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(11, 16, 32, 0.85);
-      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
     .nav {
       display: flex; align-items: center; justify-content: space-between;
-      height: 68px; gap: 16px;
+      height: 72px; gap: 20px;
     }
-    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
-    .brand-badge {
-      width: 34px; height: 34px; border-radius: 9px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: grid; place-items: center; font-weight: 900; font-size: 0.9rem; color: #fff;
+    .brand {
+      display: flex; align-items: center; gap: 11px;
+      font-weight: 800; font-size: 1.12rem; letter-spacing: -0.02em; color: var(--ink);
     }
-    .nav-cta {
-      display: flex; gap: 10px; align-items: center;
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #0f172a 0%, #2563eb 100%);
+      color: #fff; display: grid; place-items: center;
+      font-weight: 800; font-size: 0.9rem; letter-spacing: 0.02em;
     }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    @media (max-width: 820px) { .nav-links { display: none; } }
+
     .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
-      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-      cursor: pointer; border: 1px solid transparent;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer; transition: all 0.16s ease;
+      white-space: nowrap;
     }
-    .btn-primary { background: linear-gradient(135deg, var(--accent), #2563eb); color: #fff; }
-    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
-    .btn-outline { border-color: var(--border); background: var(--card); color: var(--text); }
-    .btn-outline:hover { border-color: var(--accent); background: var(--card-hover); }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25); }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+    .btn-outline { background: var(--surface); border-color: var(--border-strong); color: var(--ink); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
 
     /* Hero */
-    .hero { padding: 72px 0 48px; text-align: center; }
-    .eyebrow {
-      display: inline-block; padding: 6px 14px; border-radius: 999px;
-      background: rgba(59, 130, 246, 0.14); border: 1px solid rgba(59, 130, 246, 0.35);
-      color: #93c5fd; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+    .hero {
+      padding: 64px 0 56px;
+      background:
+        radial-gradient(800px 420px at 85% -10%, rgba(37, 99, 235, 0.09), transparent 60%),
+        radial-gradient(600px 380px at 10% 10%, rgba(5, 150, 105, 0.06), transparent 55%);
+      border-bottom: 1px solid var(--border);
     }
-    h1 {
-      font-size: clamp(2rem, 4.4vw, 3.3rem);
-      line-height: 1.14; font-weight: 850; letter-spacing: -0.03em;
-      max-width: 850px; margin: 0 auto 18px;
+    .hero-grid {
+      display: grid; grid-template-columns: 1.2fr 0.9fr; gap: 44px; align-items: center;
     }
-    .hero p {
-      color: var(--muted); font-size: 1.1rem; max-width: 680px; margin: 0 auto 28px;
-    }
-    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-    .stats {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 14px; margin-top: 44px;
-    }
-    .stat {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
-    }
-    .stat strong { display: block; font-size: 1.6rem; color: #fff; }
-    .stat span { color: var(--muted); font-size: 0.88rem; }
+    @media (max-width: 920px) { .hero-grid { grid-template-columns: 1fr; } }
 
-    /* Portfolio Section */
-    .section { padding: 48px 0; }
-    .section-head {
+    .pill-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--primary-soft); border: 1px solid #bfdbfe;
+      color: var(--primary-dark); font-size: 0.82rem; font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .pill-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.15rem);
+      line-height: 1.13; font-weight: 800; letter-spacing: -0.03em;
+      margin-bottom: 18px; color: var(--ink);
+    }
+    .hero h1 span { color: var(--primary); }
+    .hero p.lead {
+      font-size: 1.08rem; color: var(--ink-soft); max-width: 580px; margin-bottom: 28px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .trust-row {
+      display: flex; flex-wrap: wrap; gap: 20px; font-size: 0.86rem; color: var(--ink-muted); font-weight: 600;
+    }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
+    .trust-row strong { color: var(--ink); }
+
+    /* Hero Snapshot Card */
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px; box-shadow: var(--shadow-lg);
+    }
+    .hero-card-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .hero-card-head strong { font-size: 0.95rem; }
+    .live-chip {
+      font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: var(--emerald-soft); color: var(--emerald);
+    }
+    .stack-list { display: grid; gap: 12px; }
+    .stack-item {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 14px; border-radius: 12px; background: var(--surface-alt);
+      border: 1px solid var(--border); font-size: 0.9rem;
+    }
+    .stack-item strong { color: var(--ink); }
+    .stack-item span { font-weight: 700; color: var(--primary); font-size: 0.85rem; }
+
+    /* Sections */
+    .section { padding: 64px 0; }
+    .section-alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-header {
       display: flex; justify-content: space-between; align-items: flex-end;
-      flex-wrap: wrap; gap: 16px; margin-bottom: 24px;
+      flex-wrap: wrap; gap: 16px; margin-bottom: 28px;
     }
-    .section-head h2 { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em; }
-    .section-head p { color: var(--muted); font-size: 0.96rem; }
+    .section-header h2 { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.025em; }
+    .section-header p { color: var(--ink-soft); max-width: 560px; font-size: 0.96rem; }
 
-    .filters {
-      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 26px;
+    /* Services */
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;
     }
+    .service-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 24px; box-shadow: var(--shadow-sm);
+    }
+    .service-icon {
+      width: 42px; height: 42px; border-radius: 11px; background: var(--primary-soft);
+      color: var(--primary); display: grid; place-items: center; font-weight: 800; font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+    .service-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+    .service-card p { font-size: 0.9rem; color: var(--ink-soft); }
+
+    /* Filter Bar + Search */
+    .toolbar {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 14px; margin-bottom: 26px;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn {
-      padding: 8px 15px; border-radius: 999px; border: 1px solid var(--border);
-      background: var(--pill); color: var(--muted); font-weight: 600; font-size: 0.88rem;
+      padding: 8px 15px; border-radius: 999px; border: 1px solid var(--border-strong);
+      background: var(--surface); color: var(--ink-soft); font-weight: 600; font-size: 0.85rem;
       cursor: pointer; transition: all 0.15s ease;
     }
-    .filter-btn:hover { color: #fff; border-color: var(--accent); }
-    .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .filter-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
 
+    .search-box {
+      position: relative; min-width: 240px; flex: 0 1 280px;
+    }
+    .search-box input {
+      width: 100%; padding: 9px 14px; border-radius: 10px; border: 1px solid var(--border-strong);
+      background: var(--surface); font-family: inherit; font-size: 0.88rem; color: var(--ink);
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12); }
+
+    /* Project Cards */
     .grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 16px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px;
     }
     .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 18px; display: flex; flex-direction: column; justify-content: space-between;
-      gap: 14px; transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
+      padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      box-shadow: var(--shadow-sm); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
-    .card:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--card-hover); }
-    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: #93c5fd; }
+
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .site-id { display: flex; align-items: center; gap: 11px; min-width: 0; }
+    .favicon {
+      width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface-alt); display: grid; place-items: center; flex-shrink: 0; overflow: hidden;
+      font-weight: 800; font-size: 0.85rem; color: var(--primary);
+    }
+    .favicon img { width: 22px; height: 22px; object-fit: contain; }
+
     .tag {
-      font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
-      text-transform: uppercase; letter-spacing: 0.04em;
+      font-size: 0.72rem; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+      text-transform: uppercase; letter-spacing: 0.04em; flex-shrink: 0;
     }
-    .tag-shopify { background: rgba(16, 185, 129, 0.15); color: #6ee7b7; }
-    .tag-wordpress { background: rgba(59, 130, 246, 0.16); color: #93c5fd; }
-    .tag-prestashop { background: rgba(244, 114, 182, 0.16); color: #f9a8d4; }
-    .tag-custom { background: rgba(168, 85, 247, 0.18); color: #d8b4fe; }
-    .tag-edu { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
+    .tag-shopify { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .tag-wordpress { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .tag-prestashop { background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8; }
+    .tag-custom { background: #f5f3ff; color: #6d28d9; border: 1px solid #ddd6fe; }
+    .tag-edu { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
 
-    .card h3 { font-size: 1.05rem; font-weight: 700; word-break: break-word; }
-    .card p { font-size: 0.86rem; color: var(--muted); }
+    .card h3 { font-size: 1.04rem; font-weight: 700; color: var(--ink); line-height: 1.3; }
+    .card p { font-size: 0.87rem; color: var(--ink-soft); margin-top: 5px; }
     .card-link {
-      display: inline-flex; align-items: center; justify-content: space-between;
-      padding: 9px 12px; border-radius: 9px; background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border); font-size: 0.85rem; font-weight: 600; color: #93c5fd;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 10px 12px; border-radius: 10px; background: var(--surface-alt);
+      border: 1px solid var(--border); font-size: 0.83rem; font-weight: 600; color: var(--ink);
+      transition: all 0.15s ease;
     }
-    .card-link:hover { border-color: var(--accent); color: #fff; }
+    .card-link span.url { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--primary-dark); }
+    .card-link:hover { background: var(--primary-soft); border-color: #93c5fd; }
 
-    /* Services / Automation Banner */
-    .cta-box {
-      background: linear-gradient(135deg, rgba(59, 130, 246, 0.18), rgba(16, 185, 129, 0.14));
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      border-radius: 18px; padding: 34px;
-      display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: center;
+    /* Process */
+    .process-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;
     }
-    @media (max-width: 780px) { .cta-box { grid-template-columns: 1fr; } }
-    .cta-box h2 { font-size: 1.6rem; margin-bottom: 10px; }
-    .cta-box p { color: var(--muted); margin-bottom: 16px; }
-    .checklist { list-style: none; display: grid; gap: 8px; font-size: 0.94rem; }
-    .checklist li::before { content: "✓ "; color: var(--accent-2); font-weight: 800; }
+    .step-card {
+      background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+    }
+    .step-num {
+      font-size: 0.8rem; font-weight: 800; color: var(--primary); text-transform: uppercase;
+      letter-spacing: 0.06em; margin-bottom: 8px; display: block;
+    }
+    .step-card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .step-card p { font-size: 0.88rem; color: var(--ink-soft); }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff; border-radius: 20px; padding: 40px 36px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+    .cta-banner h2 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .cta-banner p { color: #cbd5e1; max-width: 560px; font-size: 0.96rem; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-white { background: #fff; color: #0f172a; }
+    .btn-white:hover { background: #f1f5f9; transform: translateY(-1px); }
+    .btn-glass { background: rgba(255, 255, 255, 0.12); color: #fff; border-color: rgba(255, 255, 255, 0.25); }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.2); }
 
     footer {
-      border-top: 1px solid var(--border); padding: 28px 0 42px; margin-top: 32px;
-      text-align: center; color: var(--muted); font-size: 0.9rem;
+      padding: 32px 0 44px; text-align: center; color: var(--ink-muted); font-size: 0.88rem;
     }
+    footer a { color: var(--primary-dark); font-weight: 600; }
   </style>
 </head>
 <body>
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <span class="brand-badge">SD</span>
+        <span class="brand-mark">SD</span>
         <span>SD Cares Enterprises</span>
       </a>
-      <div class="nav-cta">
-        <a href="https://goprosms.in" target="_blank" rel="noopener" class="btn btn-outline">GoProSms Automation</a>
-        <a href="mailto:sdcaresenterprises@gmail.com?subject=Website%20%2F%20Automation%20Project%20Inquiry" class="btn btn-primary">Get a Quote</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Live Work</a>
+        <a href="#process">Process</a>
+        <a href="https://goprosms.in" target="_blank" rel="noopener">GoProSms</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="mailto:sdcaresenterprises@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20SD%20Cares%20Enterprises" class="btn btn-primary">Request Quote</a>
       </div>
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <section class="hero">
-      <span class="eyebrow">Full-Stack Web, E-Commerce, Educational Portals &amp; n8n/WhatsApp Automation</span>
-      <h1>Live Production Websites, Stores &amp; Custom Portals Built to Convert</h1>
-      <p>
-        We design, build, and automate high-converting Shopify &amp; WordPress stores, custom SaaS/CRM platforms,
-        school &amp; coaching portals, and WhatsApp Business API workflows.
-      </p>
-      <div class="hero-actions">
-        <a href="mailto:sdcaresenterprises@gmail.com?subject=Project%20Inquiry%20from%20Portfolio" class="btn btn-primary">Email: sdcaresenterprises@gmail.com</a>
-        <a href="#portfolio" class="btn btn-outline">Explore 35+ Live Projects ↓</a>
-      </div>
-
-      <div class="stats">
-        <div class="stat"><strong>12+</strong><span>Shopify E-Commerce Stores</span></div>
-        <div class="stat"><strong>10+</strong><span>WordPress Business Sites</span></div>
-        <div class="stat"><strong>6+</strong><span>Custom SaaS, CRM &amp; Task Apps</span></div>
-        <div class="stat"><strong>5+</strong><span>Educational &amp; LMS Portals</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="portfolio">
-      <div class="section-head">
+      <div class="container hero-grid">
         <div>
-          <h2>Live Portfolio Showcase</h2>
-          <p>Click any project card below to open the live website.</p>
-        </div>
-      </div>
-
-      <div class="filters" id="filters">
-        <button class="filter-btn active" data-filter="all">All Projects (35)</button>
-        <button class="filter-btn" data-filter="shopify">Shopify (12)</button>
-        <button class="filter-btn" data-filter="wordpress">WordPress (10)</button>
-        <button class="filter-btn" data-filter="custom">Custom &amp; SaaS (6)</button>
-        <button class="filter-btn" data-filter="edu">Educational &amp; LMS (5)</button>
-        <button class="filter-btn" data-filter="prestashop">PrestaShop (2)</button>
-      </div>
-
-      <div class="grid" id="projectGrid"></div>
-    </section>
-
-    <section class="section">
-      <div class="cta-box">
-        <div>
-          <h2>Need a Website, Portal, or WhatsApp / n8n Automation?</h2>
-          <p>
-            From fast-turnaround business &amp; school websites (starting at ₹14,999/-) to custom Shopify stores,
-            CRM portals, and automated WhatsApp lead follow-ups powered by GoProSms &amp; n8n.
+          <div class="pill-badge">
+            <span class="pill-dot"></span>
+            Available for New Web, E-Commerce &amp; Automation Projects
+          </div>
+          <h1>Websites, Stores &amp; Automation Portals Built to <span>Convert Visitors Into Clients</span></h1>
+          <p class="lead">
+            SD Cares Enterprises partners with D2C brands, service businesses, and educational institutes to ship fast
+            Shopify &amp; WordPress storefronts, custom CRM/SaaS platforms, and WhatsApp/n8n lead automation.
           </p>
-          <div class="hero-actions" style="justify-content:flex-start;">
-            <a href="mailto:sdcaresenterprises@gmail.com?subject=Requesting%20Demo%20%26%20Quote" class="btn btn-primary">Request a Free 10-Min Demo</a>
-            <a href="https://goprosms.in" target="_blank" rel="noopener" class="btn btn-outline">Visit GoProSms.in</a>
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary">Explore 29 Live Websites ↓</a>
+            <a href="mailto:sdcaresenterprises@gmail.com?subject=Book%20a%2010-Min%20Project%20Demo" class="btn btn-outline">Email: sdcaresenterprises@gmail.com</a>
+          </div>
+          <div class="trust-row">
+            <span><strong>29+</strong> Live Client Deployments</span>
+            <span><strong>Shopify · WordPress · Custom</strong></span>
+            <span><strong>n8n &amp; WhatsApp API</strong> Ready</span>
           </div>
         </div>
-        <ul class="checklist">
-          <li>Shopify UI/UX, Speed &amp; Conversion Optimization</li>
-          <li>Custom WordPress, Elementor &amp; WooCommerce</li>
-          <li>School &amp; Coaching Websites + LMS / Fee Portals</li>
-          <li>Custom CRM, SaaS &amp; Task Management Systems</li>
-          <li>n8n, Make, Zapier &amp; WhatsApp Business API Bots</li>
-        </ul>
+
+        <aside class="hero-card">
+          <div class="hero-card-head">
+            <strong>Delivery Capabilities</strong>
+            <span class="live-chip">Live Portfolio</span>
+          </div>
+          <div class="stack-list">
+            <div class="stack-item"><strong>Shopify &amp; D2C E-Commerce</strong><span>11 Live Stores</span></div>
+            <div class="stack-item"><strong>WordPress &amp; Corporate Sites</strong><span>8 Live Sites</span></div>
+            <div class="stack-item"><strong>Custom SaaS, CRM &amp; Portals</strong><span>6 Live Apps</span></div>
+            <div class="stack-item"><strong>PrestaShop &amp; Educational</strong><span>4 Live Platforms</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>What We Build</h2>
+            <p>End-to-end execution from UI/UX design and development to payment, CRM, and WhatsApp automation.</p>
+          </div>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">01</div>
+            <h3>Shopify &amp; E-Commerce Growth</h3>
+            <p>Custom storefronts, mobile-first product pages, speed optimization, checkout conversion, and PrestaShop catalog builds.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">02</div>
+            <h3>WordPress &amp; Educational Portals</h3>
+            <p>Clean corporate websites, Elementor &amp; WooCommerce builds, SEO structure, and coaching/exam portals with inquiry capture.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">03</div>
+            <h3>Custom SaaS, CRM &amp; n8n Automation</h3>
+            <p>Tailored web portals, task/CRM systems, and automated WhatsApp Business API &amp; n8n lead follow-ups powered by GoProSms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Live Client &amp; Product Portfolio</h2>
+            <p>Browse our production launches across e-commerce, corporate web, custom SaaS, and education.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" id="filters">
+            <button class="filter-btn active" data-filter="all">All (29)</button>
+            <button class="filter-btn" data-filter="shopify">Shopify (11)</button>
+            <button class="filter-btn" data-filter="wordpress">WordPress (8)</button>
+            <button class="filter-btn" data-filter="custom">Custom &amp; SaaS (6)</button>
+            <button class="filter-btn" data-filter="prestashop">PrestaShop (2)</button>
+            <button class="filter-btn" data-filter="edu">Educational (2)</button>
+          </div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Search by brand or domain..." aria-label="Search portfolio" />
+          </div>
+        </div>
+
+        <div class="grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>How We Work</h2>
+            <p>Fast, transparent delivery with clear milestones and post-launch support.</p>
+          </div>
+        </div>
+        <div class="process-grid">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Scope &amp; Live Audit</h3>
+            <p>We review your goals, target audience, and current site/funnel and share a clear timeline &amp; fixed quote.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Design, Build &amp; Integrate</h3>
+            <p>Responsive UI, fast load speeds, SEO fundamentals, and direct WhatsApp/CRM lead capture.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Launch &amp; Automate</h3>
+            <p>Production deployment, testing, and optional ongoing maintenance or n8n/GoProSms workflow automation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Launch or Upgrade Your Website?</h2>
+            <p>Send us your project brief or ask for a 10-minute live walkthrough of any website in our portfolio.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="mailto:sdcaresenterprises@gmail.com?subject=Project%20Brief%20%E2%80%94%20SD%20Cares%20Enterprises" class="btn btn-white">Email: sdcaresenterprises@gmail.com</a>
+            <a href="https://goprosms.in" target="_blank" rel="noopener" class="btn btn-glass">Explore GoProSms.in ↗</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -234,59 +423,56 @@
   <footer>
     <div class="container">
       <strong>SD Cares Enterprises</strong> &bull; Web Development, E-Commerce &amp; Automation &bull;
-      <a href="mailto:sdcaresenterprises@gmail.com" style="color:#93c5fd;">sdcaresenterprises@gmail.com</a>
+      <a href="mailto:sdcaresenterprises@gmail.com">sdcaresenterprises@gmail.com</a>
     </div>
   </footer>
 
   <script>
     const projects = [
-      // Shopify (12)
-      { name: "Let's Dress Up (AU)", url: "https://letsdressup.com.au", cat: "shopify", label: "Shopify", desc: "Fashion & apparel e-commerce storefront" },
-      { name: "Royal Threads CA", url: "https://royalthreadsca.com", cat: "shopify", label: "Shopify", desc: "Apparel & lifestyle Shopify store" },
-      { name: "BodyGold India", url: "https://bodygoldindia.com", cat: "shopify", label: "Shopify", desc: "Health & nutrition D2C Shopify store" },
-      { name: "Princess Living (NZ)", url: "https://www.princessliving.co.nz", cat: "shopify", label: "Shopify", desc: "Home & lifestyle e-commerce store" },
-      { name: "Kritishaa", url: "https://kritishaa.in", cat: "shopify", label: "Shopify", desc: "Indian fashion & ethnic wear storefront" },
-      { name: "Omaira", url: "https://www.omaira.in", cat: "shopify", label: "Shopify", desc: "Boutique D2C Shopify brand" },
-      { name: "House Lounge", url: "https://www.houselounge.in", cat: "shopify", label: "Shopify", desc: "Home decor & furniture e-commerce" },
-      { name: "Blume", url: "https://www.blume.com", cat: "shopify", label: "Shopify", desc: "Modern consumer brand storefront" },
-      { name: "Lowndes London", url: "https://www.lowndeslondon.com", cat: "shopify", label: "Shopify", desc: "Luxury fashion & accessories store" },
-      { name: "In-N-Out Shop", url: "https://shop.in-n-out.com", cat: "shopify", label: "Shopify", desc: "High-volume merchandise e-commerce" },
-      { name: "Vital Proteins", url: "https://vitalproteins.com", cat: "shopify", label: "Shopify", desc: "Wellness & supplements Shopify store" },
-      { name: "Kirrin Finch", url: "https://kirrinfinch.com", cat: "shopify", label: "Shopify", desc: "Apparel & custom tailoring storefront" },
+      // Shopify (11)
+      { name: "Let's Dress Up", url: "https://letsdressup.com.au", cat: "shopify", label: "Shopify", desc: "Australian fashion & apparel D2C storefront." },
+      { name: "Royal Threads CA", url: "https://royalthreadsca.com", cat: "shopify", label: "Shopify", desc: "Apparel & lifestyle e-commerce store." },
+      { name: "Princess Living", url: "https://www.princessliving.co.nz", cat: "shopify", label: "Shopify", desc: "New Zealand home & lifestyle storefront." },
+      { name: "Kritishaa", url: "https://kritishaa.in", cat: "shopify", label: "Shopify", desc: "Indian fashion & ethnic wear Shopify store." },
+      { name: "Omaira", url: "https://www.omaira.in", cat: "shopify", label: "Shopify", desc: "Boutique D2C apparel & lifestyle brand." },
+      { name: "House Lounge", url: "https://www.houselounge.in", cat: "shopify", label: "Shopify", desc: "Home decor & furniture e-commerce store." },
+      { name: "Blume", url: "https://www.blume.com", cat: "shopify", label: "Shopify", desc: "Modern consumer D2C e-commerce experience." },
+      { name: "Lowndes London", url: "https://www.lowndeslondon.com", cat: "shopify", label: "Shopify", desc: "Luxury fashion & accessories storefront." },
+      { name: "In-N-Out Shop", url: "https://shop.in-n-out.com", cat: "shopify", label: "Shopify", desc: "High-volume brand merchandise store." },
+      { name: "Vital Proteins", url: "https://vitalproteins.com", cat: "shopify", label: "Shopify", desc: "Wellness & nutrition D2C Shopify storefront." },
+      { name: "Kirrin Finch", url: "https://kirrinfinch.com", cat: "shopify", label: "Shopify", desc: "Apparel & custom tailoring e-commerce site." },
 
-      // WordPress (10)
-      { name: "Colors Queen", url: "https://colorsqueen.in", cat: "wordpress", label: "WordPress", desc: "Cosmetics & beauty brand website" },
-      { name: "Pataka", url: "https://pataka.co.in", cat: "wordpress", label: "WordPress", desc: "Brand & product showcase website" },
-      { name: "Cyril John Mathew", url: "https://cyriljohnmathew.com", cat: "wordpress", label: "WordPress", desc: "Personal brand & portfolio website" },
-      { name: "BCC Gurgaon", url: "https://www.bccgurgaon.com", cat: "wordpress", label: "WordPress", desc: "Coaching & training institute website" },
-      { name: "Kerala Database Marketing", url: "http://keraladatabasemarketing.in", cat: "wordpress", label: "WordPress", desc: "B2B marketing & lead services site" },
-      { name: "Eklavya BCC Gurgaon", url: "https://eklavya.bccgurgaon.com", cat: "wordpress", label: "WordPress", desc: "Academic & exam preparation portal" },
-      { name: "Jalaram Ayurveda", url: "https://jalaramayurveda.com", cat: "wordpress", label: "WordPress", desc: "Ayurvedic healthcare & wellness site" },
-      { name: "Megalift Logistics", url: "https://megaliftlogistics.com", cat: "wordpress", label: "WordPress", desc: "Logistics & freight corporate website" },
-      { name: "SD Cares Enterprises", url: "https://sdcaresenterprises.com", cat: "wordpress", label: "WordPress", desc: "Agency corporate website" },
-      { name: "FreshMetz", url: "https://freshmetz.co.in", cat: "wordpress", label: "WordPress", desc: "Food & fresh delivery business site" },
-
-      // PrestaShop (2)
-      { name: "Montay Comme Des Grands", url: "http://montay.comme-des-grands.com", cat: "prestashop", label: "PrestaShop", desc: "PrestaShop e-commerce catalog & store" },
-      { name: "AyurvedMart", url: "https://ayurvedmart.com", cat: "prestashop", label: "PrestaShop", desc: "Ayurvedic online marketplace on PrestaShop" },
+      // WordPress (8)
+      { name: "Colors Queen", url: "https://colorsqueen.in", cat: "wordpress", label: "WordPress", desc: "Cosmetics & beauty brand showcase website." },
+      { name: "Pataka", url: "https://pataka.co.in", cat: "wordpress", label: "WordPress", desc: "Consumer brand & product catalog website." },
+      { name: "Cyril John Mathew", url: "https://cyriljohnmathew.com", cat: "wordpress", label: "WordPress", desc: "Executive personal brand & portfolio site." },
+      { name: "Kerala Database Marketing", url: "http://keraladatabasemarketing.in", cat: "wordpress", label: "WordPress", desc: "B2B marketing & lead generation website." },
+      { name: "Jalaram Ayurveda", url: "https://jalaramayurveda.com", cat: "wordpress", label: "WordPress", desc: "Ayurvedic healthcare & wellness website." },
+      { name: "Megalift Logistics", url: "https://megaliftlogistics.com", cat: "wordpress", label: "WordPress", desc: "Freight & logistics corporate website." },
+      { name: "SD Cares Enterprises", url: "https://sdcaresenterprises.com", cat: "wordpress", label: "WordPress", desc: "Agency services & corporate website." },
+      { name: "FreshMetz", url: "https://freshmetz.co.in", cat: "wordpress", label: "WordPress", desc: "Food & fresh delivery business website." },
 
       // Custom Websites & SaaS (6)
-      { name: "GoProSms", url: "https://goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "WhatsApp Business API, Chatbot, OTP & CRM platform" },
-      { name: "SD Cares CRM", url: "https://crm.sdcaresenterprises.com", cat: "custom", label: "Custom / SaaS", desc: "Custom CRM & client pipeline web app" },
-      { name: "Task AllIndiaNeeds", url: "http://task.allindianeeds.com", cat: "custom", label: "Custom / SaaS", desc: "Task & operations management portal" },
-      { name: "Classified GoProSms", url: "https://classified.goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "Classifieds & listings web platform" },
-      { name: "CRM Messenger", url: "http://crmmessenger.online", cat: "custom", label: "Custom / SaaS", desc: "Messaging & customer engagement CRM" },
-      { name: "Verified Questions", url: "https://verifiedquestions.com", cat: "custom", label: "Custom / SaaS", desc: "Custom Q&A and exam preparation platform" },
+      { name: "GoProSms", url: "https://goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "WhatsApp Business API, chatbot, OTP & CRM platform." },
+      { name: "SD Cares CRM", url: "https://crm.sdcaresenterprises.com", cat: "custom", label: "Custom / SaaS", desc: "Custom CRM & sales pipeline management app." },
+      { name: "Task AllIndiaNeeds", url: "http://task.allindianeeds.com", cat: "custom", label: "Custom / SaaS", desc: "Team task & operations management portal." },
+      { name: "Classified GoProSms", url: "https://classified.goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "Custom classifieds & business listings platform." },
+      { name: "CRM Messenger", url: "http://crmmessenger.online", cat: "custom", label: "Custom / SaaS", desc: "Customer messaging & CRM engagement tool." },
+      { name: "Verified Questions", url: "https://verifiedquestions.com", cat: "custom", label: "Custom / SaaS", desc: "Custom Q&A and exam preparation web platform." },
 
-      // Educational (5)
-      { name: "BCC Gurgaon Portal", url: "https://bccgurgaon.com", cat: "edu", label: "Educational", desc: "Institute website, admissions & courses" },
-      { name: "BCC LMS", url: "https://lms.bccgurgaon.com", cat: "edu", label: "Educational", desc: "Learning Management System & student portal" },
-      { name: "Eklavya Portal", url: "https://eklavya.bccgurgaon.com", cat: "edu", label: "Educational", desc: "Student learning & test series portal" },
-      { name: "Expert Coaching Classes", url: "https://expertcoachingclasses.com", cat: "edu", label: "Educational", desc: "Coaching center website & inquiries" },
-      { name: "Verified Questions (Edu)", url: "https://verifiedquestions.com", cat: "edu", label: "Educational", desc: "Verified practice questions & study portal" }
+      // PrestaShop (2)
+      { name: "Montay Comme Des Grands", url: "http://montay.comme-des-grands.com", cat: "prestashop", label: "PrestaShop", desc: "PrestaShop e-commerce storefront & catalog." },
+      { name: "AyurvedMart", url: "https://ayurvedmart.com", cat: "prestashop", label: "PrestaShop", desc: "Ayurvedic online marketplace on PrestaShop." },
+
+      // Educational (2)
+      { name: "Expert Coaching Classes", url: "https://expertcoachingclasses.com", cat: "edu", label: "Educational", desc: "Coaching institute website & student inquiry portal." },
+      { name: "Verified Questions (Edu)", url: "https://verifiedquestions.com", cat: "edu", label: "Educational", desc: "Verified practice questions & study portal." }
     ];
 
     const grid = document.getElementById("projectGrid");
+    const searchInput = document.getElementById("searchInput");
+    let activeFilter = "all";
+
     const tagClass = {
       shopify: "tag-shopify",
       wordpress: "tag-wordpress",
@@ -295,33 +481,59 @@
       edu: "tag-edu"
     };
 
-    function render(filter = "all") {
-      const list = filter === "all" ? projects : projects.filter(p => p.cat === filter);
-      grid.innerHTML = list.map(p => `
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <span class="tag ${tagClass[p.cat]}">${p.label}</span>
+    function getDomain(url) {
+      return url.replace(/^https?:\/\//, "").split("/")[0];
+    }
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const list = projects.filter(p => {
+        const matchesCat = activeFilter === "all" || p.cat === activeFilter;
+        const matchesQuery = !q || p.name.toLowerCase().includes(q) || p.url.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      if (!list.length) {
+        grid.innerHTML = `<p style="color:var(--ink-soft);grid-column:1/-1;">No matching projects found.</p>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const domain = getDomain(p.url);
+        const initials = p.name.slice(0, 2).toUpperCase();
+        return `
+          <article class="card">
+            <div>
+              <div class="card-head">
+                <div class="site-id">
+                  <div class="favicon">
+                    <img src="https://www.google.com/s2/favicons?domain=${domain}&sz=64" alt="${p.name}" onerror="this.style.display='none';this.parentElement.textContent='${initials}';" />
+                  </div>
+                  <h3>${p.name}</h3>
+                </div>
+                <span class="tag ${tagClass[p.cat]}">${p.label}</span>
+              </div>
+              <p>${p.desc}</p>
             </div>
-            <h3 style="margin-top:10px;">${p.name}</h3>
-            <p style="margin-top:4px;">${p.desc}</p>
-          </div>
-          <a class="card-link" href="${p.url}" target="_blank" rel="noopener">
-            <span>${p.url.replace(/^https?:\/\//, "")}</span>
-            <span>↗</span>
-          </a>
-        </article>
-      `).join("");
+            <a class="card-link" href="${p.url}" target="_blank" rel="noopener">
+              <span class="url">${domain}</span>
+              <span>Visit ↗</span>
+            </a>
+          </article>
+        `;
+      }).join("");
     }
 
     document.getElementById("filters").addEventListener("click", (e) => {
       if (!e.target.matches(".filter-btn")) return;
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
       e.target.classList.add("active");
-      render(e.target.dataset.filter);
+      activeFilter = e.target.dataset.filter;
+      render();
     });
 
-    render("all");
+    searchInput.addEventListener("input", render);
+    render();
   </script>
 </body>
 </html>
