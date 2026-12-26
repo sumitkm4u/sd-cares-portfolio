@@ -39,22 +39,42 @@
 
     /* Scroll indicator, small studio mascot and purposeful interactions */
     header{border-top-color:#e5e1e1}.page-progress{position:fixed;top:0;left:0;right:0;height:3px;background:#e5e1e1;z-index:100;pointer-events:none}.page-progress-fill{height:100%;background:var(--primary);width:0;transform-origin:left center;transition:width .08s linear}
-    .robot-buddy{position:fixed;left:0;top:0;width:58px;height:62px;z-index:58;pointer-events:none;will-change:transform;transform:translate3d(calc(100vw - 82px),calc(100vh - 86px),0);filter:drop-shadow(0 5px 5px #1717191c)}.robot-svg{overflow:visible}.robot-head{transform-box:fill-box;transform-origin:center bottom;}.robot-eyes{transition:transform .15s ease}.robot-buddy.docked .robot-head{animation:robotPeek .5s ease-out}.robot-speech{position:absolute;bottom:65px;right:0;white-space:nowrap;padding:5px 9px;background:#171719;color:white;border-radius:5px;font-size:.67rem;font-weight:750;opacity:0;transform:translateY(4px);transition:opacity .18s,transform .18s}.robot-buddy.docked .robot-speech{opacity:1;transform:translateY(0)}.robot-buddy.is-hidden{display:none}.mascot-toggle{font-size:.72rem}.mascot-toggle[aria-pressed="false"]{color:var(--ink-muted)}@keyframes robotPeek{0%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}100%{transform:rotate(0)}}
+    .robot-buddy{position:fixed;left:0;top:0;width:64px;height:68px;z-index:58;pointer-events:none;will-change:transform;transform:translate3d(calc(100vw - 88px),calc(100vh - 92px),0);filter:drop-shadow(0 5px 5px #1717191c)}
+    .robot-svg{overflow:visible}.robot-head,.robot-arm,.robot-eye,.robot-pupil,.robot-chest{transform-box:fill-box;transform-origin:center}.robot-head{transform-origin:center bottom;transition:transform .3s cubic-bezier(.2,.7,.3,1.2)}.robot-eye{transition:transform .13s ease}.robot-pupil{transition:transform .06s linear}.robot-buddy[data-mood="slow"] .robot-head{transform:rotate(-9deg) translateY(2px)}.robot-buddy[data-mood="sleep"] .robot-head{transform:rotate(-15deg) translateY(3px)}.robot-buddy[data-mood="excited"] .robot-head{transform:rotate(9deg) translateY(-2px)}.robot-buddy[data-mood="happy"] .robot-head{transform:rotate(-6deg) translateY(-2px)}.robot-buddy[data-mood="slow"] .robot-eye{transform:scaleY(.43)}.robot-buddy[data-mood="sleep"] .robot-eye,.robot-buddy.blinking .robot-eye{transform:scaleY(.09)}.robot-buddy[data-mood="excited"] .robot-eye{transform:scale(1.12,1.10)}.robot-buddy[data-mood="happy"] .robot-eye{transform:scaleY(.72)}.robot-buddy[data-mood="sleep"] .robot-chest{animation:robotBreath 1.7s ease-in-out infinite}.robot-buddy[data-mood="happy"] .robot-arm-right{transform-origin:left center;animation:robotWave .35s ease-in-out 3}.robot-buddy[data-mood="excited"] .robot-antenna{fill:#ff86a0}.robot-buddy[data-mood="sleep"] .robot-antenna{opacity:.45}
+    .robot-speech{position:absolute;bottom:72px;right:0;max-width:136px;white-space:nowrap;padding:5px 9px;background:#171719;color:white;border-radius:6px;font-size:.67rem;font-weight:750;opacity:0;transform:translateY(4px);transition:opacity .18s,transform .18s}.robot-buddy.show-message .robot-speech{opacity:1;transform:translateY(0)}.robot-buddy.bubble-right .robot-speech{right:auto;left:0}.robot-buddy.is-hidden{display:none}.mascot-toggle{font-size:.72rem}.mascot-toggle[aria-pressed="false"]{color:var(--ink-muted)}
+    @keyframes robotBreath{50%{opacity:.4}}@keyframes robotWave{50%{transform:rotate(-35deg)}}
     .project-process .process-step{background:#fff;border:0;border-left:1px solid var(--border);text-align:left;min-height:65px;cursor:pointer;font:inherit;color:var(--ink);transition:color .15s,border-color .15s;padding-top:4px;padding-bottom:4px}.project-process .process-step:hover,.project-process .selected-stage{border-left:3px solid var(--primary);color:var(--primary-dark)}.process-info{padding-top:13px}.process-info p{border-top:1px solid var(--border);padding-top:13px;font-size:.83rem;color:var(--ink-soft);line-height:1.55}.process-info strong{color:var(--ink)}
     .why-section{background:#f6f5f1;border-block:1px solid var(--border)}.why-heading{align-items:end}.why-layout{display:grid;grid-template-columns:minmax(235px,.76fr) minmax(0,1.24fr);gap:24px;align-items:stretch}.why-tabs{display:grid;grid-template-rows:repeat(4,1fr);border-top:1px solid var(--border-strong)}.why-tab{width:100%;display:grid;grid-template-columns:27px minmax(0,1fr) 20px;align-items:center;gap:12px;border:none;border-bottom:1px solid var(--border-strong);border-left:3px solid transparent;background:transparent;text-align:left;padding:20px 15px;color:var(--ink-muted);font:inherit;transition:background .18s,color .18s,border-color .18s}.why-tab span:first-child{font-size:.78rem;font-weight:750;letter-spacing:.05em}.why-tab strong{font-size:.98rem;line-height:1.35;color:var(--ink);font-weight:750}.why-tab .why-arrow{font-weight:800;text-align:right;color:var(--primary);opacity:.55}.why-tab:hover,.why-tab.active{background:#fff;border-left-color:var(--primary);color:var(--primary-dark)}.why-tab.active .why-arrow{opacity:1}.why-panel{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;background:#171719;color:#fff;padding:34px;min-height:290px;border-top:4px solid var(--primary)}.why-stat{font-size:clamp(2.8rem,5.5vw,4.8rem);font-weight:800;letter-spacing:-.07em;line-height:1;color:#fff;border-right:1px solid #49444a;padding-right:18px}.why-stat span{display:block;color:#ff8b9d;font-size:.72rem;letter-spacing:.11em;font-weight:750;margin-top:12px}.why-panel-copy .work-eyebrow{color:#ff8b9d!important}.why-panel h3{font-size:clamp(1.24rem,2.5vw,1.65rem);line-height:1.27;font-weight:750;letter-spacing:-.03em;margin-bottom:13px}.why-panel-copy>p:not(.work-eyebrow){color:#e5dce0;font-size:.89rem;line-height:1.67;margin-bottom:18px}.why-link{font-size:.84rem;color:#fff;text-decoration:underline;text-underline-offset:4px;font-weight:750}.why-link:hover{color:#ff9aaa}.footer-registration{color:var(--ink-muted);font-size:.77rem}.footer-registration strong{font-weight:750;color:var(--ink);white-space:nowrap}.footer-info{gap:9px 14px}.footer-copy:hover{background:var(--primary-soft)}
     @media(max-width:1120px){.nav{gap:16px}.nav-links{gap:15px}.why-panel{grid-template-columns:120px minmax(0,1fr);padding:26px;gap:18px}}
     @media(max-width:980px){.why-layout{grid-template-columns:minmax(0,1fr);gap:15px}.why-tabs{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,1fr)}.why-tab{padding:14px 10px;grid-template-columns:20px minmax(0,1fr) 15px;gap:7px}.why-tab strong{font-size:.87rem}.why-panel{min-height:250px}.process-info p{font-size:.8rem}}
     @media(max-width:520px){.why-tabs{grid-template-columns:1fr;grid-template-rows:auto}.why-panel{grid-template-columns:1fr;gap:15px;padding:22px;min-height:0}.why-stat{border-right:0;border-bottom:1px solid #49444a;padding:0 0 15px;font-size:3.15rem;display:flex;align-items:end;gap:14px}.why-stat span{margin:0 0 5px}.why-tab{min-height:53px}.footer-registration{flex-basis:100%}}
-    @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eyes{transition:none}.robot-buddy.docked .robot-head{animation:none}}
+    /* Technology capabilities */
+    .stack-section{background:#fff;border-top:1px solid var(--border);padding-block:56px}.stack-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px}.stack-intro h2{font-size:clamp(1.8rem,3.7vw,2.85rem);letter-spacing:-.045em;line-height:1.14;margin-bottom:8px}.stack-intro p:not(.work-eyebrow){max-width:56ch;color:var(--ink-soft);font-size:.92rem}.stack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border-strong);border-left:1px solid var(--border-strong)}.stack-card{min-width:0;padding:22px 20px;border-right:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);background:#fff;transition:background .2s,box-shadow .2s}.stack-card:hover,.stack-card:focus-within{background:#fbf4f5;box-shadow:inset 0 3px var(--primary)}.stack-code{color:var(--primary-dark);font-size:.72rem;letter-spacing:.09em;font-weight:800;display:block;margin-bottom:10px}.stack-card h3{font-size:1.07rem;letter-spacing:-.025em;line-height:1.35;margin-bottom:8px}.stack-card p{font-size:.82rem;color:var(--ink-soft);line-height:1.6;margin-bottom:13px}.stack-tags{display:flex;gap:6px;flex-wrap:wrap}.stack-tags span{border:1px solid var(--border);background:#f8f7f6;padding:4px 7px;font-size:.71rem;font-weight:700;color:var(--ink-soft)}.stack-ecosystem{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:19px}.stack-eco{display:flex;gap:14px;align-items:center;padding:15px 16px;background:#171719;color:white}.stack-eco strong{font-size:.92rem;color:white;display:block}.stack-eco p{font-size:.76rem;color:#dfd6d8;line-height:1.45;margin:2px 0 0}.stack-eco svg{width:36px;height:36px;flex:none;color:#ff8b9d}.stack-foot{font-size:.74rem;color:var(--ink-muted);margin-top:10px}.stack-intro .text-link{flex:none}
+    @media(max-width:860px){.stack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stack-intro{align-items:start}}@media(max-width:520px){.stack-grid,.stack-ecosystem{grid-template-columns:1fr}.stack-intro{display:block}.stack-intro .text-link{display:inline-block;margin-top:10px}.stack-card{padding:17px 16px}.stack-section{padding-block:42px}.stack-eco{padding:13px}}
+    /* GoProSMS product spotlight */
+    .gps-section{background:#f6f5f1;border-top:1px solid var(--border);scroll-margin-top:90px;padding-block:70px}
+    .gps-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:44px;align-items:start}
+    .gps-kicker{display:flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.12em;font-weight:800;color:var(--primary-dark);margin-bottom:14px}.gps-kicker::before{content:"";width:22px;height:3px;background:var(--primary)}
+    .gps-copy h2{font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.08;letter-spacing:-.055em;margin-bottom:16px}.gps-copy>p{color:var(--ink-soft);max-width:48ch;font-size:.98rem;line-height:1.7}
+    .gps-plan{background:#fff;border:1px solid var(--border);border-top:3px solid var(--primary);margin:26px 0 19px;padding:19px 20px}.gps-price{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--border)}.gps-price strong{font-size:2.05rem;letter-spacing:-.055em}.gps-price small{font-weight:700;color:var(--ink-muted)}.gps-price span{font-size:.72rem;font-weight:800;color:var(--primary-dark);letter-spacing:.06em}
+    .gps-limits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:15px}.gps-limits div{display:flex;align-items:center;gap:8px;font-size:.84rem;font-weight:650;line-height:1.35}.gps-tick{color:var(--primary);font-weight:800}
+    .gps-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.gps-note{font-size:.73rem!important;color:var(--ink-muted)!important;margin-top:13px;line-height:1.5!important}
+    .gps-demo{background:#171719;color:white;padding:24px;min-height:420px;border-top:4px solid var(--primary)}.gps-demo-label{font-size:.72rem;font-weight:800;letter-spacing:.1em;color:#ff9baa;margin-bottom:5px}.gps-demo h3{font-size:1.25rem;letter-spacing:-.025em;margin-bottom:6px}.gps-demo-intro{font-size:.8rem;color:#d9d3d4;margin-bottom:15px}
+    .gps-choices{display:flex;gap:5px;margin-bottom:17px;flex-wrap:wrap}.gps-choice{background:#29282b;color:#e5dce0;border:1px solid #575258;padding:9px 11px;font:inherit;font-weight:700;font-size:.74rem;cursor:pointer;transition:background .2s,border-color .2s}.gps-choice:hover,.gps-choice[aria-pressed="true"]{background:#c8102e;color:#fff;border-color:#f5657d}
+    .gps-example{background:#fff;color:var(--ink);min-height:240px;border:1px solid #ddd8da;display:grid;grid-template-rows:auto 1fr auto}.gps-demo-head{padding:12px 14px;background:#f1eeed;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.75rem;font-weight:750}.gps-dot{color:var(--primary-dark);font-size:.7rem;font-weight:750}.gps-messages{padding:16px 14px;display:grid;gap:9px;align-content:start}.gps-bubble{padding:9px 12px;max-width:90%;font-size:.83rem;line-height:1.45;border-radius:3px;background:#f0edeb;justify-self:start}.gps-bubble.reply{background:#fbe6ea;color:#571020;justify-self:end}.gps-next{padding:10px 14px;font-size:.75rem;border-top:1px solid #e4e0e0;color:var(--ink-soft)}.gps-next strong{color:var(--primary-dark)}.gps-demo-foot{font-size:.76rem;color:#dfd6d8;margin-top:12px;line-height:1.55}.gps-example.refresh{animation:gpsSwitch .3s ease-out}@keyframes gpsSwitch{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:900px){.gps-grid{grid-template-columns:1fr;gap:24px}.gps-section{padding-block:48px}.gps-copy>p{max-width:64ch}}
+    @media(max-width:480px){.gps-demo{padding:16px;min-height:0}.gps-plan{padding:14px}.gps-limits{gap:10px}.gps-limits div{font-size:.77rem}.gps-choices{gap:4px}.gps-choice{flex:1;padding:8px 6px}.gps-actions .btn{font-size:.8rem;flex:1}.gps-example{min-height:245px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gps-example.refresh{animation:none}.gps-choice{transition:none}}
+    @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eye,.robot-pupil,.robot-head{transition:none}.robot-buddy *{animation:none!important}}
   </style>
 </head>
 <body>
   <div class="page-progress" aria-hidden="true"><div id="pageProgress" class="page-progress-fill"></div></div>
-  <div class="robot-buddy docked" id="robotBuddy" aria-hidden="true">
+  <div class="robot-buddy docked show-message" id="robotBuddy" data-mood="ready" aria-hidden="true">
     <div class="robot-speech">Let's build!</div>
-    <svg class="robot-svg" viewBox="0 0 72 76" width="58" height="62" xmlns="http://www.w3.org/2000/svg" focusable="false">
-      <g class="robot-head"><path d="M36 12 V5" stroke="#272528" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="5" r="4" fill="#c8102e"/><rect x="7" y="21" width="9" height="16" rx="4" fill="#c8102e"/><rect x="56" y="21" width="9" height="16" rx="4" fill="#c8102e"/><rect x="12" y="13" width="48" height="34" rx="12" fill="#fff" stroke="#171719" stroke-width="2.5"/><rect x="18" y="20" width="36" height="21" rx="8" fill="#171719"/><g id="robotEyes" class="robot-eyes"><ellipse cx="28" cy="29" rx="3.6" ry="4.6" fill="#fff"/><ellipse cx="44" cy="29" rx="3.6" ry="4.6" fill="#fff"/><path d="M31 36 Q36 40 41 36" stroke="#ff6079" stroke-width="2" fill="none" stroke-linecap="round"/></g></g>
-      <path d="M22 52 Q14 50 11 56" stroke="#171719" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M50 52 Q58 50 61 56" stroke="#171719" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="23" y="46" width="26" height="21" rx="9" fill="#fff" stroke="#171719" stroke-width="2.5"/><rect x="29" y="52" width="14" height="7" rx="2" fill="#c8102e"/><path d="M28 67 L25 72 M44 67 L47 72" stroke="#171719" stroke-width="3" stroke-linecap="round"/><ellipse cx="36" cy="74" rx="20" ry="2" fill="#171719" opacity=".12"/>
+    <svg class="robot-svg" viewBox="0 0 72 76" width="64" height="68" xmlns="http://www.w3.org/2000/svg" focusable="false">
+      <g class="robot-head"><path d="M36 12 V5" stroke="#272528" stroke-width="3" stroke-linecap="round"/><circle class="robot-antenna" cx="36" cy="5" r="4" fill="#c8102e"/><rect x="7" y="21" width="9" height="16" rx="4" fill="#c8102e"/><rect x="56" y="21" width="9" height="16" rx="4" fill="#c8102e"/><rect x="12" y="13" width="48" height="34" rx="12" fill="#fff" stroke="#171719" stroke-width="2.5"/><rect x="18" y="20" width="36" height="21" rx="8" fill="#171719"/><g id="robotEyes" class="robot-eyes"><g class="robot-eye"><ellipse cx="27.5" cy="28.5" rx="5.5" ry="6.1" fill="#fff"/><g class="robot-pupil"><circle cx="27.5" cy="28.5" r="2.6" fill="#171719"/><circle cx="28.4" cy="27.5" r=".8" fill="#fff"/></g></g><g class="robot-eye"><ellipse cx="44.5" cy="28.5" rx="5.5" ry="6.1" fill="#fff"/><g class="robot-pupil"><circle cx="44.5" cy="28.5" r="2.6" fill="#171719"/><circle cx="45.4" cy="27.5" r=".8" fill="#fff"/></g></g></g><path id="robotMouth" d="M31 36 Q36 40 41 36" stroke="#ff6079" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+      <path d="M22 52 Q14 50 11 56" stroke="#171719" stroke-width="3" fill="none" stroke-linecap="round"/><path class="robot-arm robot-arm-right" d="M50 52 Q58 50 61 56" stroke="#171719" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="23" y="46" width="26" height="21" rx="9" fill="#fff" stroke="#171719" stroke-width="2.5"/><rect class="robot-chest" x="29" y="52" width="14" height="7" rx="2" fill="#c8102e"/><path d="M28 67 L25 72 M44 67 L47 72" stroke="#171719" stroke-width="3" stroke-linecap="round"/><ellipse cx="36" cy="74" rx="20" ry="2" fill="#171719" opacity=".12"/>
     </svg>
   </div>
 
@@ -69,7 +89,7 @@
         <a href="#why-us">Why SDC</a>
         <a href="#experience">Experience</a>
         <a href="#faq">FAQs</a>
-        <a href="https://goprosms.in" target="_blank" rel="noopener">GoProSms</a>
+        <a href="#goprosms">GoProSms</a>
       </nav>
       <div class="nav-actions">
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">☰ Menu</button>
@@ -153,6 +173,25 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section stack-section" id="technology" aria-labelledby="stackTitle">
+      <div class="container">
+        <div class="stack-intro"><div><p class="work-eyebrow">/ TECHNOLOGY &amp; SOLUTIONS</p><h2 id="stackTitle">Built on the right stack.</h2><p>From fast marketing sites to business-critical applications, we scope the architecture, integrations and user experience around your requirements.</p></div><a href="#projectStarter" class="text-link">Discuss your build ↗</a></div>
+        <div class="stack-grid">
+          <article class="stack-card"><span class="stack-code">01 / FRONTEND</span><h3>Interfaces people enjoy using.</h3><p>Responsive dashboards, landing pages, accessible interfaces and custom web applications.</p><div class="stack-tags"><span>React</span><span>Next.js</span><span>JavaScript</span><span>HTML / CSS</span></div></article>
+          <article class="stack-card"><span class="stack-code">02 / BACKEND</span><h3>Business logic that scales.</h3><p>Custom data models, secure authentication, APIs, role-based access and server-side integrations.</p><div class="stack-tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Node.js</span><span>REST APIs</span></div></article>
+          <article class="stack-card"><span class="stack-code">03 / COMMERCE</span><h3>Stores made to sell.</h3><p>Custom storefronts, product catalogs, checkout flows, payments and order-management integrations.</p><div class="stack-tags"><span>Shopify</span><span>WooCommerce</span><span>PrestaShop</span><span>WordPress</span></div></article>
+          <article class="stack-card"><span class="stack-code">04 / ENTERPRISE</span><h3>Connected business systems.</h3><p>Custom ERP, CRM, inventory, reporting, staff portals and workflows with defined permissions.</p><div class="stack-tags"><span>ERP</span><span>CRM</span><span>MySQL</span><span>PostgreSQL</span></div></article>
+          <article class="stack-card"><span class="stack-code">05 / LEARNING</span><h3>Digital learning platforms.</h3><p>LMS and education portals with course libraries, enrollment, assessments, learner dashboards and admin tools.</p><div class="stack-tags"><span>LMS</span><span>EdTech</span><span>Student portals</span><span>Course management</span></div></article>
+          <article class="stack-card"><span class="stack-code">06 / AUTOMATION</span><h3>Make routine work lighter.</h3><p>Integrate CRM, approved WhatsApp messaging, webhooks, notifications, and AI-assisted workflows where appropriate.</p><div class="stack-tags"><span>n8n</span><span>GoProSMS</span><span>Webhooks</span><span>AI workflows</span></div></article>
+        </div>
+        <div class="stack-ecosystem">
+          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 14h24l-2 21H10L8 14Z" stroke="currentColor" stroke-width="2"/><path d="M15 14v-4a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m15 25 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Shopify ecosystem</strong><p>Store development, custom themes and commerce integrations.</p></div></div>
+          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="5" y="7" width="30" height="24" rx="6" stroke="currentColor" stroke-width="2"/><path d="M12 31v5l7-5M12 19h.1m7.9 0h.1m7.9 0h.1" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Meta business messaging ecosystem</strong><p>WhatsApp Business API, Instagram and Messenger integrations through eligible channels.</p></div></div>
+        </div>
+        <p class="stack-foot">Technology and third-party integrations are selected according to the project scope, account eligibility and platform requirements.</p>
       </div>
     </section>
 
@@ -280,6 +319,41 @@
             <a href="mailto:support@goprosms.in?subject=Project%20Brief%20%E2%80%94%20SD%20Cares%20Enterprises" class="btn btn-white">Email: support@goprosms.in</a>
             <a href="https://goprosms.in" target="_blank" rel="noopener" class="btn btn-glass">Explore GoProSms.in ↗</a>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="section gps-section" id="goprosms" aria-labelledby="gpsTitle">
+      <div class="container gps-grid">
+        <div class="gps-copy">
+          <div class="gps-kicker">BUILT BY SD CARES · GOPROSMS</div>
+          <h2 id="gpsTitle">Conversations that turn into customers.</h2>
+          <p>Manage WhatsApp and supported social conversations in one workspace. Start with one person, keep enquiry history together, reply to customers, and organize your next follow-up.</p>
+          <div class="gps-plan">
+            <div class="gps-price"><div><strong>₹0</strong> <small>/ month</small></div><span>STARTER PLAN</span></div>
+            <div class="gps-limits">
+              <div><span class="gps-tick">✓</span> 1 WhatsApp channel</div><div><span class="gps-tick">✓</span> 2 social accounts</div>
+              <div><span class="gps-tick">✓</span> 1 team seat</div><div><span class="gps-tick">✓</span> 5 social posts/month</div>
+              <div><span class="gps-tick">✓</span> 2 GB storage</div><div><span class="gps-tick">✓</span> No card required</div>
+            </div>
+          </div>
+          <div class="gps-actions"><a class="btn btn-primary" href="https://goprosms.in/" target="_blank" rel="noopener">Get started free ↗</a><a class="btn btn-outline" href="https://goprosms.in/pricing" target="_blank" rel="noopener">Compare plans ↗</a></div>
+          <p class="gps-note">Free platform subscription. Messaging provider and third-party fees may apply. Channel setup and platform messaging policies apply; AI, automated workflows and lead credits are not included in Starter.</p>
+        </div>
+        <div class="gps-demo">
+          <p class="gps-demo-label">TRY A REAL-LIFE SCENARIO</p>
+          <h3>What would you use it for?</h3>
+          <p class="gps-demo-intro">Select your business type to see a sample manual conversation.</p>
+          <div class="gps-choices" role="group" aria-label="Choose a business scenario">
+            <button type="button" class="gps-choice" data-gps="shop" aria-pressed="true">Online store</button>
+            <button type="button" class="gps-choice" data-gps="service" aria-pressed="false">Local services</button>
+            <button type="button" class="gps-choice" data-gps="agency" aria-pressed="false">Agency / B2B</button>
+          </div>
+          <div class="gps-example" id="gpsExample" aria-live="polite">
+            <div class="gps-demo-head"><span id="gpsChannel">WhatsApp · Product enquiry</span><span class="gps-dot">● Example</span></div>
+            <div class="gps-messages"><p class="gps-bubble" id="gpsIncoming">Hi! Is the blue jacket available in medium?</p><p class="gps-bubble reply" id="gpsReply">Yes! I can share size details and the product link.</p></div>
+            <p class="gps-next"><strong>Next:</strong> <span id="gpsNext">Keep the enquiry and reply history together, then follow up with permission.</span></p>
+          </div>
+          <p class="gps-demo-foot" id="gpsBenefit">For stores: reply to product questions, keep order enquiries organized, and plan social posts. This is an illustration only; no messages are sent.</p>
         </div>
       </div>
     </section>
@@ -487,12 +561,118 @@
     document.getElementById('whyTabs').addEventListener('click',e=>{const btn=e.target.closest('[data-why]');if(btn)openWhy(btn.dataset.why);});document.getElementById('whyTabs').addEventListener('keydown',e=>{const current=whyButtons.indexOf(document.activeElement);if(current<0)return;let next=current;if(e.key==='ArrowDown'||e.key==='ArrowRight')next=(current+1)%whyButtons.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')next=(current+whyButtons.length-1)%whyButtons.length;else if(e.key==='Home')next=0;else if(e.key==='End')next=whyButtons.length-1;else return;e.preventDefault();openWhy(whyButtons[next].dataset.why,true);});
     const stageData={discover:['Discover','We start by understanding your business, users, existing systems, preferred features and project constraints.'],design:['Design','We define the page structure, workflows and visual direction so you can review the experience before development.'],develop:['Develop','We build the agreed features, connect selected integrations and prepare the website or application for testing.'],deliver:['Deliver','We verify the agreed scope, prepare launch and handover, and discuss ongoing maintenance or support.']};
     document.querySelector('.project-process').addEventListener('click',e=>{const btn=e.target.closest('[data-stage]');if(!btn||!stageData[btn.dataset.stage])return;document.querySelectorAll('[data-stage]').forEach(el=>{const on=el===btn;el.classList.toggle('selected-stage',on);el.setAttribute('aria-pressed',String(on));});const detail=document.getElementById('processDetail');const title=document.createElement('strong');title.textContent=stageData[btn.dataset.stage][0]+': ';detail.replaceChildren(title,document.createTextNode(stageData[btn.dataset.stage][1]));});
-    const robot=document.getElementById('robotBuddy');const robotEyes=document.getElementById('robotEyes');const mascotToggle=document.getElementById('mascotToggle');const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');const touchPreference=window.matchMedia('(pointer: coarse)');let robotEnabled=true,robotFrame=0,robotTimer=0;let robotX=Math.max(8,window.innerWidth-82),robotY=Math.max(84,window.innerHeight-86),targetX=robotX,targetY=robotY;
-    function paintRobot(){robot.style.transform='translate3d('+robotX.toFixed(1)+'px,'+robotY.toFixed(1)+'px,0)';}
-    function animateRobot(){robotFrame=0;if(!robotEnabled||motionPreference.matches||touchPreference.matches)return;robotX+=(targetX-robotX)*.16;robotY+=(targetY-robotY)*.16;paintRobot();if(Math.abs(targetX-robotX)+Math.abs(targetY-robotY)>.6)robotFrame=requestAnimationFrame(animateRobot);}
-    function queueRobot(){if(!robotFrame)robotFrame=requestAnimationFrame(animateRobot);}
-    function dockRobot(){targetX=Math.max(8,window.innerWidth-82);targetY=Math.max(84,window.innerHeight-86);robot.classList.add('docked');robotEyes.style.transform='';if(motionPreference.matches){robotX=targetX;robotY=targetY;paintRobot();}else queueRobot();}
-    document.addEventListener('pointermove',e=>{if(!robotEnabled||motionPreference.matches||touchPreference.matches||e.pointerType==='touch')return;robot.classList.remove('docked');targetX=Math.max(6,Math.min(window.innerWidth-64,e.clientX+(e.clientX>window.innerWidth-100?-74:25)));targetY=Math.max(85,Math.min(window.innerHeight-68,e.clientY+(e.clientY>window.innerHeight-90?-80:20)));robotEyes.style.transform='translate('+ (e.clientX>robotX?1.2:-1.2)+'px,'+(e.clientY>robotY?1:-1)+'px)';queueRobot();clearTimeout(robotTimer);robotTimer=setTimeout(dockRobot,1500);},{passive:true});document.addEventListener('pointerleave',dockRobot);window.addEventListener('resize',dockRobot,{passive:true});motionPreference.addEventListener('change',dockRobot);mascotToggle.addEventListener('click',()=>{robotEnabled=!robotEnabled;robot.classList.toggle('is-hidden',!robotEnabled);mascotToggle.setAttribute('aria-pressed',String(robotEnabled));mascotToggle.textContent=robotEnabled?'Pause bot':'Show bot';if(robotEnabled)dockRobot();else{clearTimeout(robotTimer);if(robotFrame)cancelAnimationFrame(robotFrame);robotFrame=0;}});paintRobot();
+    const gpsScenarios={
+      shop:['WhatsApp · Product enquiry','Hi! Is the blue jacket available in medium?','Yes! I can share size details and the product link.','Keep the enquiry and reply history together, then follow up with permission.','For stores: reply to product questions, keep order enquiries organized, and plan social posts.'],
+      service:['Instagram · Service enquiry','Do you have an appointment available this Saturday?','I can check our schedule. What time works for you?','Confirm the booking manually. Keep a record of the conversation.','For local services: manage appointment questions and customer enquiries without switching between supported channels.'],
+      agency:['WhatsApp · Project enquiry','We need a new website. Can we get a quotation?','Absolutely. Please share your requirements and target launch date.','Record the project requirements and keep the next follow-up in context.','For agencies: keep inbound enquiries in one place, learn what the buyer needs and reply with a tailored proposal.']
+    };
+    document.querySelector('.gps-choices').addEventListener('click',e=>{
+      const choice=e.target.closest('[data-gps]');if(!choice)return;
+      const data=gpsScenarios[choice.dataset.gps];if(!data)return;
+      document.querySelectorAll('[data-gps]').forEach(btn=>btn.setAttribute('aria-pressed',String(choice===btn)));
+      ['gpsChannel','gpsIncoming','gpsReply','gpsNext','gpsBenefit'].forEach((id,i)=>document.getElementById(id).textContent=data[i]+(i===4?' This is an illustration only; no messages are sent.':''));
+      const example=document.getElementById('gpsExample');example.classList.remove('refresh');void example.offsetWidth;example.classList.add('refresh');
+      pageProgressUpdate();
+    });
+    const robot=document.getElementById('robotBuddy');
+    const robotPupils=Array.from(robot.querySelectorAll('.robot-pupil'));
+    const robotMouth=document.getElementById('robotMouth');
+    const robotSpeech=robot.querySelector('.robot-speech');
+    const mascotToggle=document.getElementById('mascotToggle');
+    const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const touchPreference=window.matchMedia('(pointer: coarse)');
+    const robotFaces={
+      ready:['M31 36 Q36 40 41 36','Let’s build!'],
+      curious:['M32 36 Q36 39 40 36',''],
+      slow:['M32 37 Q36 35 40 37','Taking it easy…'],
+      sleep:['M33 36 Q36 34 39 36 Q36 39 33 36','Zzz…'],
+      excited:['M34 34 Q39 34 39 37 Q39 40 34 38 Z','Whoa!'],
+      happy:['M31 35 Q36 41 41 35','Nice choice!']
+    };
+    let robotEnabled=true,robotFrame=0,robotTimer=0,robotSleepTimer=0,robotBlinkTimer=0,robotBlinkEnd=0,moodUntil=0;
+    const robotClamp=(n,min,max)=>Math.min(Math.max(n,min),Math.max(min,max));
+    const dockX=()=>Math.max(8,window.innerWidth-88),dockY=()=>Math.max(84,window.innerHeight-92);
+    let robotX=dockX(),robotY=dockY(),targetX=robotX,targetY=robotY;
+    let cursorX=null,cursorY=null,lastPointerTime=0,robotSpeed=0,slowSince=0,gazeX=0,gazeY=0;
+    let robotMood='ready',message='Let’s build!';
+    function canMoveRobot(){return robotEnabled&&!motionPreference.matches&&!touchPreference.matches&&!document.hidden;}
+    function setRobotMood(mood,words=robotFaces[mood][1]){
+      if(robotMood!==mood){robotMood=mood;robot.dataset.mood=mood;robotMouth.setAttribute('d',robotFaces[mood][0]);robot.classList.remove('blinking');}
+      if(message!==words){message=words;robotSpeech.textContent=words;}
+      robot.classList.toggle('show-message',Boolean(words));
+    }
+    function paintRobot(){
+      robot.style.transform='translate3d('+robotX.toFixed(1)+'px,'+robotY.toFixed(1)+'px,0)';
+      robot.classList.toggle('bubble-right',robotX<150);
+      const awake=cursorX!==null&&!robot.classList.contains('docked')&&robotMood!=='sleep'&&!motionPreference.matches;
+      const dx=awake?cursorX-(robotX+32):0,dy=awake?cursorY-(robotY+25):0;
+      const distance=Math.hypot(dx,dy);const strength=Math.min(1,distance/21);
+      const gx=distance?dx/distance*2.35*strength:0,gy=distance?dy/distance*2.75*strength:0;
+      gazeX+=(gx-gazeX)*.42;gazeY+=(gy-gazeY)*.42;
+      robotPupils.forEach(pupil=>{pupil.style.transform='translate('+gazeX.toFixed(2)+'px,'+gazeY.toFixed(2)+'px)';});
+      return Math.abs(gx-gazeX)+Math.abs(gy-gazeY);
+    }
+    function animateRobot(){
+      robotFrame=0;if(!canMoveRobot())return;
+      const ease=robotMood==='slow'?.073:robotMood==='excited'?.23:.15;
+      robotX+=(targetX-robotX)*ease;robotY+=(targetY-robotY)*ease;
+      const gazeDelta=paintRobot();
+      if(Math.abs(targetX-robotX)+Math.abs(targetY-robotY)>.4||gazeDelta>.05)robotFrame=requestAnimationFrame(animateRobot);
+    }
+    function queueRobot(){if(canMoveRobot()&&!robotFrame)robotFrame=requestAnimationFrame(animateRobot);}
+    function clearRobotTimers(){clearTimeout(robotTimer);clearTimeout(robotSleepTimer);clearTimeout(robotBlinkTimer);clearTimeout(robotBlinkEnd);robot.classList.remove('blinking');}
+    function scheduleBlink(){
+      clearTimeout(robotBlinkTimer);if(!canMoveRobot())return;
+      robotBlinkTimer=setTimeout(()=>{if(!canMoveRobot())return;if(robotMood!=='sleep'){robot.classList.add('blinking');robotBlinkEnd=setTimeout(()=>robot.classList.remove('blinking'),140);}scheduleBlink();},2400+Math.random()*2400);
+    }
+    function dockRobot(sleepy=false){
+      clearTimeout(robotTimer);clearTimeout(robotSleepTimer);
+      cursorX=null;cursorY=null;lastPointerTime=0;robotSpeed=0;slowSince=0;moodUntil=0;
+      targetX=dockX();targetY=dockY();robot.classList.add('docked');
+      setRobotMood(sleepy?'slow':'ready');
+      if(!canMoveRobot()){robotX=targetX;robotY=targetY;gazeX=gazeY=0;paintRobot();return;}
+      queueRobot();
+      robotSleepTimer=setTimeout(()=>{if(canMoveRobot()&&robot.classList.contains('docked')){setRobotMood('sleep');queueRobot();}},sleepy?3000:5000);
+    }
+    function handleRobotMovement(e){
+      if(!canMoveRobot()||e.pointerType==='touch')return;
+      const now=performance.now(); const elapsed=lastPointerTime?now-lastPointerTime:Infinity;
+      const distance=cursorX===null?0:Math.hypot(e.clientX-cursorX,e.clientY-cursorY);
+      const speed=Number.isFinite(elapsed)&&elapsed<350?distance/Math.max(10,elapsed):0;
+      robotSpeed=robotSpeed*.42+speed*.58;
+      const waking=robot.classList.contains('docked');
+      if(waking){robot.classList.remove('docked');slowSince=0;robotSpeed=0;moodUntil=now+450;setRobotMood('happy','Oh, hi!');}
+      cursorX=e.clientX;cursorY=e.clientY;lastPointerTime=now;
+      if(!waking&&robotSpeed>1.2){moodUntil=now+850;slowSince=0;setRobotMood('excited');}
+      else if(!waking&&robotSpeed<.12){if(!slowSince)slowSince=now;if(now-slowSince>500&&now>moodUntil)setRobotMood('slow');}
+      else if(!waking){slowSince=0;if(now>moodUntil)setRobotMood('curious');}
+      if(now>moodUntil&&robotMood!=='slow'&&robotMood!=='curious'&&robotSpeed>=.12)setRobotMood('curious');
+      targetX=robotClamp(e.clientX+(e.clientX>window.innerWidth-120?-82:29),6,window.innerWidth-72);
+      targetY=robotClamp(e.clientY+(e.clientY>window.innerHeight-108?-92:27),84,window.innerHeight-74);
+      queueRobot();clearTimeout(robotTimer);clearTimeout(robotSleepTimer);robotTimer=setTimeout(()=>dockRobot(true),1800);
+    }
+    document.addEventListener('pointermove',handleRobotMovement,{passive:true});
+    document.addEventListener('pointerleave',()=>dockRobot(true));
+    document.addEventListener('click',e=>{
+      if(!canMoveRobot()||e.pointerType==='touch'||!(e.target instanceof Element))return;
+      if(e.target.closest('#mascotToggle'))return;
+      const action=e.target.closest('button,a,[role="tab"]');
+      if(!action)return;
+      const now=performance.now();moodUntil=now+1100;
+      setRobotMood('happy',action.closest('.brief-studio')?'Great idea!':action.closest('.why-section')?'Good question!':'Nice choice!');
+      queueRobot();
+    },{passive:true});
+    function resetRobotMotion(){clearRobotTimers();if(robotFrame)cancelAnimationFrame(robotFrame);robotFrame=0;dockRobot();scheduleBlink();}
+    window.addEventListener('resize',resetRobotMotion,{passive:true});
+    motionPreference.addEventListener('change',resetRobotMotion);
+    touchPreference.addEventListener('change',resetRobotMotion);
+    document.addEventListener('visibilitychange',resetRobotMotion);
+    mascotToggle.addEventListener('click',()=>{
+      robotEnabled=!robotEnabled;robot.classList.toggle('is-hidden',!robotEnabled);
+      mascotToggle.setAttribute('aria-pressed',String(robotEnabled));mascotToggle.textContent=robotEnabled?'Pause bot':'Show bot';
+      resetRobotMotion();
+    });
+    dockRobot();scheduleBlink();paintRobot();
     quickFilter("all");
   </script>
 </body>
