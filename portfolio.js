@@ -4,7 +4,6 @@ const projects = [
       { name: "Princess Living", url: "https://www.princessliving.co.nz", cat: "shopify", label: "Shopify", desc: "New Zealand home & lifestyle storefront." },
       { name: "Kritishaa", url: "https://kritishaa.in", cat: "shopify", label: "Shopify", desc: "Indian fashion & ethnic wear Shopify store." },
       { name: "Omaira", url: "https://www.omaira.in", cat: "shopify", label: "Shopify", desc: "Boutique D2C apparel & lifestyle brand." },
-      { name: "House Lounge", url: "https://www.houselounge.in", cat: "shopify", label: "Shopify", desc: "Home decor & furniture e-commerce store.", live: false },
       { name: "Blume", url: "https://www.blume.com", cat: "shopify", label: "Shopify", desc: "Modern consumer D2C e-commerce experience." },
       { name: "Lowndes London", url: "https://www.lowndeslondon.com", cat: "shopify", label: "Shopify", desc: "Luxury fashion & accessories storefront." },
       { name: "In-N-Out Shop", url: "https://shop.in-n-out.com", cat: "shopify", label: "Shopify", desc: "High-volume brand merchandise store." },
@@ -14,27 +13,16 @@ const projects = [
       { name: "Colors Queen", url: "https://colorsqueen.com/", cat: "wordpress", label: "WordPress", desc: "Cosmetics & beauty brand showcase website." },
       { name: "Pataka", url: "https://pataka.co.in", cat: "wordpress", label: "WordPress", desc: "Consumer brand & product catalog website." },
       { name: "Cyril John Mathew", url: "https://cyriljohnmathew.com", cat: "wordpress", label: "WordPress", desc: "Professional services website with biography, service content and appointment entry point." },
-      { name: "Kerala Database Marketing", url: "http://keraladatabasemarketing.in", cat: "wordpress", label: "WordPress", desc: "B2B marketing & lead generation website.", live: false },
       { name: "Jalaram Ayurveda", url: "https://jalaramayurveda.com", cat: "wordpress", label: "WordPress", desc: "Ayurvedic product catalogue and online shopping website." },
       { name: "Megalift Logistics", url: "https://megaliftlogistics.com", cat: "wordpress", label: "WordPress", desc: "Freight & logistics corporate website." },
-      { name: "SD Cares Enterprises", url: "https://sdcaresenterprises.com", cat: "wordpress", label: "WordPress", desc: "Agency services & corporate website.", live: false },
-      { name: "FreshMetz", url: "https://freshmetz.co.in", cat: "wordpress", label: "WordPress", desc: "Food & fresh delivery business website.", live: false },
 
       { name: "GoProSms", url: "https://goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "WhatsApp Business API, chatbot, OTP & CRM platform." },
-      { name: "SD Cares CRM", url: "https://crm.sdcaresenterprises.com", cat: "custom", label: "Custom / SaaS", desc: "Custom CRM & sales pipeline management app.", live: false },
-      { name: "Task AllIndiaNeeds", url: "http://task.allindianeeds.com", cat: "custom", label: "Custom / SaaS", desc: "Team task & operations management portal.", live: false },
-      { name: "Classified GoProSms", url: "https://classified.goprosms.in", cat: "custom", label: "Custom / SaaS", desc: "Custom classifieds & business listings platform.", live: false },
-      { name: "CRM Messenger", url: "http://crmmessenger.online", cat: "custom", label: "Custom / SaaS", desc: "Customer messaging & CRM engagement tool.", live: false },
-      { name: "Verified Questions", url: "https://verifiedquestions.com", cat: "custom", label: "Custom / SaaS", desc: "Custom Q&A and exam preparation web platform.", live: false },
 
-      { name: "Montay Comme Des Grands", url: "http://montay.comme-des-grands.com", cat: "prestashop", label: "PrestaShop", desc: "PrestaShop e-commerce storefront & catalog.", live: false },
       { name: "AyurvedMart", url: "https://ayurvedmart.com", cat: "prestashop", label: "PrestaShop", desc: "Ayurvedic online marketplace on PrestaShop." },
 
-      { name: "Expert Coaching Classes", url: "https://expertcoachingclasses.com", cat: "edu", label: "Educational", desc: "Coaching institute website & student inquiry portal.", live: false },
-      { name: "Verified Questions (Edu)", url: "https://verifiedquestions.com", cat: "edu", label: "Educational", desc: "Verified practice questions & study portal.", live: false }
     ];
 
-    const activeProjects=projects.filter(p=>p.live!==false);
+    const activeProjects=projects;
     const grid = document.getElementById("projectGrid");
     const searchInput = document.getElementById("searchInput");
     let activeFilter = "all";
@@ -59,10 +47,10 @@ const projects = [
         return matchesCat && matchesQuery;
       });
 
-      document.getElementById("resultCount").textContent = `Showing ${list.length} of ${activeProjects.length} available projects`;
+      document.getElementById("resultCount").textContent = `Showing ${list.length} of ${activeProjects.length} selected examples`;
       document.getElementById("clearSearch").disabled = !searchInput.value;
       if (!list.length) {
-        grid.innerHTML = `<p style="color:var(--ink-soft);grid-column:1/-1;">No matching projects found.</p>`;
+        grid.innerHTML = `<p style="color:var(--ink-soft);grid-column:1/-1;">No matching examples found.</p>`;
         return;
       }
 
