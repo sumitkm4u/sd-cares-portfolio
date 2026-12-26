@@ -401,6 +401,58 @@
       footer { padding-bottom: 100px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+    /* Refinement: logo-only masthead, responsive navigation and project interactions */
+    .brand-logo { width: 150px; }
+    .nav { justify-content: space-between; }
+    .brand { gap: 0; }
+    .nav-links { margin-left: 15px; }
+    .nav-actions { margin-left: auto; }
+    .menu-toggle { display: none; border: 1px solid var(--border-strong); background: #fff; color: var(--ink); padding: 8px 11px; border-radius: 9px; min-height: 40px; font: inherit; font-size: .84rem; font-weight: 750; cursor: pointer; }
+    .menu-toggle:hover, .menu-toggle[aria-expanded="true"] { color: var(--primary-dark); border-color: var(--primary); background: var(--primary-soft); }
+    .toolbar { display: grid; grid-template-columns: 1fr minmax(210px, 290px); align-items: center; }
+    .search-box { display: flex; align-items: center; gap: 7px; min-width: 0; width: 100%; }
+    .search-box input { flex: 1; min-width: 0; }
+    .search-clear { flex-shrink: 0; width: 36px; height: 39px; border: 1px solid var(--border-strong); border-radius: 9px; background: #fff; color: var(--ink-soft); cursor: pointer; font: inherit; font-weight: 800; }
+    .search-clear:hover { border-color: var(--primary); color: var(--primary-dark); }
+    .search-clear:disabled { opacity: .35; cursor: default; }
+    .result-info { display: flex; justify-content: space-between; gap: 12px; padding: 0 2px; margin: -9px 0 18px; color: var(--ink-muted); font-size: .84rem; font-weight: 600; }
+    .card-actions { display: flex; align-items: stretch; gap: 8px; margin-top: auto; }
+    .card-actions .card-link { min-width: 0; flex: 1; }
+    .project-detail { border: 1px solid var(--border-strong); background: white; color: var(--ink); padding: 9px 12px; min-height: 42px; border-radius: 10px; font: inherit; font-size: .81rem; font-weight: 750; cursor: pointer; }
+    .project-detail:hover { color: var(--primary-dark); border-color: var(--primary); background: var(--primary-soft); }
+    .project-dialog { position: fixed; inset: 0; margin: auto; width: min(548px,calc(100% - 32px)); max-height: calc(100% - 32px); overflow: auto; border: 1px solid var(--border); border-radius: 20px; background: #fff; color: var(--ink); box-shadow: 0 28px 90px #17171966; padding: 0; }
+    .project-dialog::backdrop { background: #171719b0; backdrop-filter: blur(5px); }
+    .dialog-top { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; background: #171719; color: white; border-top: 4px solid var(--primary); }
+    .dialog-top span { text-transform: uppercase; letter-spacing: .08em; font-weight: 750; font-size: .75rem; color: #ff91a1; }
+    .dialog-close { background: #ffffff18; border: 1px solid #ffffff33; border-radius: 9px; color: white; width: 38px; height: 38px; font-size: 1.35rem; cursor: pointer; }
+    .dialog-close:hover { background: var(--primary); }
+    .dialog-body { padding: 28px 24px; }
+    .dialog-body h2 { font-size: clamp(1.35rem, 4vw, 1.9rem); line-height: 1.25; margin: 10px 0; }
+    .dialog-body p { color: var(--ink-soft); margin-bottom: 14px; line-height: 1.6; }
+    .dialog-url { font-size: .83rem; overflow-wrap: anywhere; color: var(--primary-dark); margin-bottom: 22px; }
+    .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .dialog-actions .btn { min-width: 0; flex: 1 1 160px; white-space: normal; text-align: center; }
+    .footer-logo { width: 128px; }
+    @media (max-width: 1160px) {
+      .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+      .nav-links.is-open { display: flex; position: absolute; flex-direction: column; align-items: stretch; gap: 3px; top: calc(100% + 1px); right: 22px; width: min(290px,calc(100vw - 44px)); padding: 10px; margin: 0; border: 1px solid var(--border); border-radius: 13px; background: #fff; box-shadow: var(--shadow-md); }
+      .nav-links.is-open a { padding: 12px 14px; border-radius: 8px; font-size: .9rem; }
+      .nav-links.is-open a:hover { background: var(--primary-soft); }
+    }
+    @media (max-width: 760px) { .toolbar { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) {
+      .brand-logo { width: 116px; }
+      .nav { gap: 6px; }
+      .nav-actions { gap: 6px; }
+      .menu-toggle { padding: 8px; font-size: .76rem; min-height: 38px; }
+      .nav-links.is-open { right: 18px; width: min(280px,calc(100vw - 36px)); }
+      .result-info { font-size: .78rem; }
+      .card-actions { gap: 6px; }
+      .project-detail { font-size: .76rem; padding: 8px; }
+      .dialog-body { padding: 20px; }
+      .dialog-top { padding: 16px 20px; }
+    }
   </style>
 </head>
 <body>
@@ -408,9 +460,8 @@
     <div class="container nav">
       <a href="#" class="brand">
         <img class="brand-logo" src="./sdc-logo.png" width="250" height="72" alt="SD Cares Enterprises" />
-        <span class="brand-name" aria-hidden="true">SD Cares<br />Enterprises</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="primaryNav" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#experience">Experience (2020–2026)</a>
         <a href="#portfolio">Portfolio (29)</a>
@@ -418,6 +469,7 @@
         <a href="https://goprosms.in" target="_blank" rel="noopener">GoProSms</a>
       </nav>
       <div class="nav-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">☰ Menu</button>
         <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn">Copy Email</button>
         <a href="mailto:support@goprosms.in?subject=Project%20Inquiry%20%E2%80%94%20SD%20Cares%20Enterprises" class="btn btn-primary">Request Quote</a>
       </div>
@@ -432,7 +484,7 @@
             <span class="pill-dot"></span>
             Building High-Converting Digital Products Since 2020
           </div>
-          <h1>Websites, E-Commerce Stores &amp; Automation Built to <span>Win Real Clients</span></h1>
+          <h1>Websites, E&#8209;Commerce Stores &amp; Automation Built to <span>Win Real Clients</span></h1>
           <p class="lead">
             Since 2020, SD Cares Enterprises has shipped production Shopify &amp; WordPress storefronts, PrestaShop marketplaces,
             custom SaaS/CRM portals, and n8n + WhatsApp Business API workflows across India, AU, NZ, UK, CA &amp; US.
@@ -580,10 +632,12 @@
             <button class="filter-btn" data-filter="edu">Educational (2)</button>
           </div>
           <div class="search-box">
-            <input type="search" id="searchInput" placeholder="Search by brand or domain..." aria-label="Search portfolio" />
+            <input type="search" id="searchInput" placeholder="Search by brand or domain..." aria-label="Search portfolio" autocomplete="off" />
+            <button type="button" class="search-clear" id="clearSearch" aria-label="Clear search" title="Clear search" disabled>×</button>
           </div>
         </div>
 
+        <div class="result-info"><span id="resultCount" role="status" aria-live="polite"></span><span>Explore the work · View details</span></div>
         <div class="grid" id="projectGrid"></div>
       </div>
     </section>
@@ -640,13 +694,18 @@
   <div class="floating-bar">
     <a href="#portfolio">Portfolio (29)</a>
     <a href="#faq">FAQs</a>
-    <button type="button" onclick="copyEmail()">Copy Email</button>
+    <button type="button" onclick="copyEmail(event)">Copy Email</button>
     <a href="mailto:support@goprosms.in?subject=Requesting%20Quote" class="primary-pill">Get Quote ↗</a>
   </div>
 
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="projectTitle">
+    <div class="dialog-top"><span>Project overview</span><button class="dialog-close" type="button" id="dialogClose" aria-label="Close project details">×</button></div>
+    <div class="dialog-body"><span class="tag" id="projectTag"></span><h2 id="projectTitle"></h2><p id="projectDescription"></p><div class="dialog-url" id="projectUrl"></div><div class="dialog-actions"><a class="btn btn-primary" id="projectVisit" target="_blank" rel="noopener">Visit website ↗</a><a class="btn btn-outline" id="projectInquiry">Request similar project</a></div></div>
+  </dialog>
+
   <footer>
     <div class="container">
-      <div class="footer-brand"><img class="footer-logo" src="./sdc-logo.png" width="250" height="72" alt="" /><strong>SD Cares Enterprises</strong></div>
+      <div class="footer-brand"><img class="footer-logo" src="./sdc-logo.png" width="250" height="72" alt="SD Cares Enterprises" /></div>
       <div class="footer-info"><span>Est. 2020 &bull; Web Development, E-Commerce &amp; Automation</span><a href="mailto:support@goprosms.in">support@goprosms.in</a></div>
     </div>
   </footer>
@@ -712,6 +771,8 @@
         return matchesCat && matchesQuery;
       });
 
+      document.getElementById("resultCount").textContent = `Showing ${list.length} of ${projects.length} projects`;
+      document.getElementById("clearSearch").disabled = !searchInput.value;
       if (!list.length) {
         grid.innerHTML = `<p style="color:var(--ink-soft);grid-column:1/-1;">No matching projects found.</p>`;
         return;
@@ -734,10 +795,12 @@
               </div>
               <p>${p.desc}</p>
             </div>
-            <a class="card-link" href="${p.url}" target="_blank" rel="noopener">
-              <span class="url">${domain}</span>
-              <span>Visit ↗</span>
-            </a>
+            <div class="card-actions">
+              <button class="project-detail" type="button" data-project="${projects.indexOf(p)}" aria-label="View ${p.name} project details">Details</button>
+              <a class="card-link" href="${p.url}" target="_blank" rel="noopener">
+                <span class="url">${domain}</span><span>Visit ↗</span>
+              </a>
+            </div>
           </article>
         `;
       }).join("");
@@ -747,18 +810,18 @@
       activeFilter = cat;
       document.querySelectorAll(".filter-btn").forEach(b => {
         b.classList.toggle("active", b.dataset.filter === cat);
+        b.setAttribute("aria-pressed", String(b.dataset.filter === cat));
       });
       render();
     }
 
-    function copyEmail() {
-      navigator.clipboard.writeText("support@goprosms.in");
-      const btn = document.getElementById("copyEmailBtn");
-      if (btn) {
-        const old = btn.textContent;
-        btn.textContent = "Copied!";
-        setTimeout(() => btn.textContent = old, 1800);
-      }
+    async function copyEmail(event) {
+      const btn = event?.currentTarget || document.getElementById("copyEmailBtn");
+      if (!btn) return;
+      const old = "Copy Email";
+      try { await navigator.clipboard.writeText("support@goprosms.in"); btn.textContent = "Copied!"; }
+      catch { btn.textContent = "Email: support@goprosms.in"; }
+      setTimeout(() => { btn.textContent = old; }, 1800);
     }
 
     document.getElementById("copyEmailBtn").addEventListener("click", copyEmail);
@@ -769,7 +832,31 @@
     });
 
     searchInput.addEventListener("input", render);
-    render();
+    document.getElementById("clearSearch").addEventListener("click", () => { searchInput.value = ""; render(); searchInput.focus(); });
+    const menuToggle = document.getElementById("menuToggle");
+    const primaryNav = document.getElementById("primaryNav");
+    function closeMenu() { primaryNav.classList.remove("is-open"); menuToggle.setAttribute("aria-expanded", "false"); }
+    menuToggle.addEventListener("click", () => { const open = primaryNav.classList.toggle("is-open"); menuToggle.setAttribute("aria-expanded", String(open)); });
+    primaryNav.addEventListener("click", e => { if (e.target.closest("a")) closeMenu(); });
+    document.addEventListener("click", e => { if (!primaryNav.contains(e.target) && !menuToggle.contains(e.target)) closeMenu(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && primaryNav.classList.contains("is-open")) { closeMenu(); menuToggle.focus(); } });
+    const dialog = document.getElementById("projectDialog");
+    grid.addEventListener("click", e => {
+      const button = e.target.closest("button[data-project]");
+      if (!button) return;
+      const p = projects[Number(button.dataset.project)];
+      if (!p) return;
+      document.getElementById("projectTitle").textContent = p.name;
+      document.getElementById("projectTag").textContent = p.label;
+      document.getElementById("projectDescription").textContent = p.desc;
+      document.getElementById("projectUrl").textContent = getDomain(p.url);
+      document.getElementById("projectVisit").href = p.url;
+      document.getElementById("projectInquiry").href = "mailto:support@goprosms.in?subject=" + encodeURIComponent("Project enquiry – " + p.name);
+      dialog.showModal();
+    });
+    document.getElementById("dialogClose").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", e => { if (e.target === dialog) { const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); } });
+    quickFilter("all");
   </script>
 </body>
 </html>
