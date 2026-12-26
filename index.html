@@ -272,6 +272,12 @@
     /* Buyer-intent services and partner delivery */
     .agency-band{margin-top:25px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,.7fr);gap:28px;align-items:center;border-top:4px solid var(--primary);background:#171719;color:#fff;padding:27px 29px}.agency-band .work-eyebrow{color:#ff9bab!important;margin-bottom:8px}.agency-band h3{font-size:clamp(1.24rem,3vw,1.75rem);letter-spacing:-.03em;line-height:1.3;margin-bottom:12px}.agency-band-copy>p:not(.work-eyebrow){font-size:.86rem;line-height:1.68;color:#ded6d8;max-width:70ch}.agency-band-action{display:grid;gap:9px;border-left:1px solid #50494c;padding-left:24px}.agency-band-action>span{font-size:.65rem;font-weight:800;letter-spacing:.1em;color:#ff9bab}.agency-band-action small{font-size:.72rem;line-height:1.45;color:#ded6d8}.service-card[id]{scroll-margin-top:100px}.service-card .service-body h3{line-height:1.3}.service-card .service-body p{line-height:1.63}
     @media(max-width:740px){.agency-band{grid-template-columns:1fr;padding:21px;gap:17px}.agency-band-action{border-left:0;border-top:1px solid #50494c;padding:14px 0 0}}
+    /* Engaging, goal-led studio hero */
+    .creative-hero{padding:57px 0 52px;background:#f5f3ef}.creative-grid{gap:52px;align-items:center}.creative-hero h1{font-size:clamp(2.65rem,4.5vw,4rem);line-height:1.04;letter-spacing:-.058em}.creative-hero h1>span,.creative-hero h1>em{display:block}.creative-hero .eyebrow{margin-bottom:16px;line-height:1.4;font-size:.66rem;letter-spacing:.12em}.creative-hero .lead{font-size:.93rem;line-height:1.67;margin-top:18px;max-width:56ch}.hero-intents{margin-top:20px;border-top:1px solid var(--border-strong);padding-top:13px}.hero-intent-label{font-size:.63rem;font-weight:800;color:var(--ink-muted);letter-spacing:.11em;display:block;margin-bottom:9px}.hero-intent-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}.hero-intent{display:grid;grid-template-columns:auto 1fr 13px;align-items:center;gap:6px;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--border-strong);border-radius:3px;padding:9px 8px;font:inherit;min-height:52px;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}.hero-intent:hover{background:var(--primary-soft);border-color:var(--primary);transform:translateY(-2px)}.hero-intent[aria-pressed="true"]{border-color:var(--primary);background:var(--primary-soft);box-shadow:inset 0 -2px var(--primary)}.hero-intent .intent-num{font-size:.65rem;font-weight:800;color:var(--primary-dark);letter-spacing:.02em}.hero-intent strong{font-size:.73rem;line-height:1.32;letter-spacing:-.015em}.hero-intent>span:last-child{font-size:.86rem;font-weight:800;text-align:right;color:var(--primary)}.hero-intent-feedback{min-height:18px;color:var(--ink-muted);font-size:.7rem;line-height:1.45;margin-top:8px}.creative-hero .hero-cta{margin-top:18px;gap:19px}.creative-hero .hero-cta .btn{padding:12px 18px;min-height:45px}.hero-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border-strong);margin-top:26px;padding-top:15px;gap:10px}.hero-proof>div{border-right:1px solid var(--border-strong);padding-right:8px}.hero-proof>div:last-child{border:0}.hero-proof strong{display:block;color:var(--ink);font-size:1.43rem;font-weight:800;line-height:1.1;letter-spacing:-.045em;margin-bottom:5px}.hero-proof>div>span{font-size:.68rem;color:var(--ink-muted);font-weight:650;line-height:1.3;display:block}.hero-proof-arrow{font-size:.85rem;color:var(--primary)}.brief-studio{position:relative;border-top-width:4px;box-shadow:0 12px 30px #17171912}.brief-top{margin-bottom:17px}.brief-live-dot{display:inline-block;background:#ff8b9d;width:7px;height:7px;border-radius:50%;margin:0 6px 1px 0}.brief-subtitle{font-size:.74rem;line-height:1.4;color:#d8d1d3;margin:6px 0 0}.brief-studio.brief-update{animation:briefReady .48s ease-out}@keyframes briefReady{0%{box-shadow:0 0 0 3px #c8102e66,0 12px 30px #17171912}100%{box-shadow:0 12px 30px #17171912}}.brief-studio #briefTitle:focus{outline:none}.brief-studio #briefTitle:focus-visible{outline:2px solid var(--primary);outline-offset:4px}
+    @media(max-width:1050px){.creative-grid{gap:30px}.hero-intent{grid-template-columns:1fr 12px;gap:5px}.hero-intent .intent-num{display:none}.hero-intent strong{font-size:.72rem}}
+    @media(max-width:740px){.creative-hero{padding:38px 0 35px}.creative-grid{grid-template-columns:1fr;gap:24px}.creative-hero h1{font-size:clamp(2.65rem,8.1vw,4rem)}.creative-hero .lead{font-size:.91rem}.hero-intent{grid-template-columns:1fr 12px}.hero-proof{margin-top:22px}.brief-studio{padding:18px 15px 17px}}
+    @media(max-width:380px){.hero-intent-grid{grid-template-columns:1fr;gap:5px}.hero-intent{min-height:39px;padding:8px 11px;grid-template-columns:23px 1fr 16px}.hero-intent .intent-num{display:inline}.hero-intent strong{font-size:.77rem}.hero-proof>div>span{font-size:.63rem}.hero-proof strong{font-size:1.23rem}}
+    @media(prefers-reduced-motion:reduce){.hero-intent{transition:none}.hero-intent:hover{transform:none}.brief-studio.brief-update{animation:none}}
     @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eye,.robot-pupil,.robot-head{transition:none}.robot-buddy *{animation:none!important}}
   </style>
 </head>
@@ -310,14 +316,27 @@
     <section class="hero creative-hero" id="start">
       <div class="container hero-grid creative-grid">
         <div class="hero-intro">
-          <p class="eyebrow"><span></span> SD CARES / DEVELOPMENT STUDIO</p>
-          <h1>From <em>brief</em><br />to build<span class="hero-period">.</span></h1>
-          <p class="lead">SD Cares Enterprises is a website design, development and automation agency in India. We build and redesign WordPress and Shopify websites, custom software, CRM and business workflows for companies and digital agencies in India and internationally.</p>
-          <div class="hero-cta"><a href="#projectStarter" class="btn btn-primary" id="startBrief">Start your brief <span aria-hidden="true">↗</span></a><a href="#selectedWork" class="text-link">See selected work <span aria-hidden="true">↓</span></a></div>
-          <div class="studio-signature"><div class="signature-marker" aria-hidden="true">&lt;/&gt;</div><p><strong>Built around the business.</strong><br />Design · Development · Integration · Support</p></div>
+          <p class="eyebrow"><span></span> SD CARES / DESIGN · DEVELOPMENT · AUTOMATION</p>
+          <h1><span>Better websites.</span><em>Smarter workflows.</em></h1>
+          <p class="lead">SD Cares Enterprises is a website design, redesign and automation agency in India. We build WordPress and Shopify websites, custom software and connected business systems for companies and digital agencies worldwide.</p>
+          <div class="hero-intents" id="heroIntents" role="group" aria-label="Choose a project starting point">
+            <span class="hero-intent-label">WHAT DO YOU NEED?</span>
+            <div class="hero-intent-grid">
+              <button type="button" class="hero-intent" data-hero-intent="new" aria-pressed="true"><span class="intent-num">01</span><strong>Build a website</strong><span aria-hidden="true">↗</span></button>
+              <button type="button" class="hero-intent" data-hero-intent="redesign" aria-pressed="false"><span class="intent-num">02</span><strong>Redesign my site</strong><span aria-hidden="true">↗</span></button>
+              <button type="button" class="hero-intent" data-hero-intent="automation" aria-pressed="false"><span class="intent-num">03</span><strong>Automate my work</strong><span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="hero-intent-feedback" id="heroIntentFeedback" aria-live="polite">Select your goal to shape the project brief.</p>
+          </div>
+          <div class="hero-cta"><a href="#projectStarter" class="btn btn-primary" id="startBrief">Start your project <span aria-hidden="true">↗</span></a><a href="#selectedWork" class="text-link">See selected work <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-proof" aria-label="About the team">
+            <div><strong>6+</strong><span>Years of experience</span></div>
+            <div><strong>3–5</strong><span>Focused development staff</span></div>
+            <div><strong>India <span class="hero-proof-arrow" aria-hidden="true">↗</span></strong><span>Remote project delivery</span></div>
+          </div>
         </div>
         <section class="brief-studio" id="projectStarter" aria-labelledby="briefTitle">
-          <div class="brief-top"><div><span class="brief-kicker">INTERACTIVE PROJECT BUILDER</span><h2 id="briefTitle">What are we building?</h2></div><div class="brief-index" id="briefIndex" aria-hidden="true">01<span>/04</span></div></div>
+          <div class="brief-top"><div><span class="brief-kicker"><span class="brief-live-dot" aria-hidden="true"></span> INTERACTIVE PROJECT BUILDER</span><h2 id="briefTitle" tabindex="-1">What are we building?</h2><p class="brief-subtitle">Shape a brief, then share it when you’re ready.</p></div><div class="brief-index" id="briefIndex" aria-hidden="true">01<span>/04</span></div></div>
           <fieldset class="brief-field"><legend>01 / Choose a service</legend><div class="brief-choices" id="serviceOptions">
             <button type="button" class="brief-choice is-selected" data-service="website" aria-pressed="true"><span>01</span><strong>Website</strong><small>Brand &amp; enquiries</small></button>
             <button type="button" class="brief-choice" data-service="commerce" aria-pressed="false"><span>02</span><strong>E-commerce</strong><small>Products &amp; checkout</small></button>
@@ -328,7 +347,7 @@
           <div class="brief-preview" aria-live="polite"><div class="brief-preview-label"><span>YOUR STARTING POINT</span><a href="#portfolio" id="briefPortfolio">Related work ↗</a></div><p id="briefScope">Responsive design · Content management · Lead capture</p></div>
           <details class="brief-notes"><summary>Add context (optional)</summary><label class="sr-only" for="briefNotes">Project requirements</label><textarea id="briefNotes" rows="3" maxlength="500" placeholder="What should the project achieve?" ></textarea></details>
           <div class="brief-actions"><a class="btn brief-send" id="briefEmail" href="mailto:support@goprosms.in?subject=Project%20enquiry">Send my brief <span aria-hidden="true">↗</span></a><button class="brief-copy" type="button" id="briefCopy">Copy brief</button></div>
-          <p class="brief-help" id="briefFeedback" role="status">Opens your email app with a pre-filled brief. No information is sent until you choose to send it.</p>
+          <p class="brief-help" id="briefFeedback" role="status">No sign-up required. Your draft opens in your email app; nothing is sent automatically.</p>
         </section>
       </div>
     </section>
@@ -806,24 +825,41 @@
     };
     let briefService = 'website';
     let briefGoal = 'Launch something new';
+    const heroIntentMap={
+      new:{service:'website',goal:'Launch something new',feedback:'New website selected · choose your scope on the project builder.'},
+      redesign:{service:'website',goal:'Improve an existing system',feedback:'Redesign selected · your starting scope now includes a site audit.'},
+      automation:{service:'automation',goal:'Launch something new',feedback:'Automation selected · your starting scope now covers workflow mapping.'}
+    };
+    const upgradeScopes={website:'Website audit · UI/UX redesign · Content and URL migration',commerce:'Store audit · Theme improvements · Product and checkout UX',software:'Existing workflow review · Feature upgrades · API integration',automation:'Workflow audit · Integration fixes · Process improvements'};
+    const supportScopes={website:'Website maintenance · Content updates · Scoped issue fixes',commerce:'Store maintenance · Theme support · Scoped issue fixes',software:'Application support · Bug fixes · Scoped enhancements',automation:'Workflow support · Monitoring requirements · Scoped improvements'};
+    function relevantBriefScope(){return briefGoal==='Improve an existing system'?(upgradeScopes[briefService]||briefData[briefService].scope):briefGoal==='Get ongoing technical support'?(supportScopes[briefService]||briefData[briefService].scope):briefData[briefService].scope;}
+
     const briefNotes = document.getElementById('briefNotes');
     const briefEmail = document.getElementById('briefEmail');
     const briefFeedback = document.getElementById('briefFeedback');
     function buildBrief() {
       const data = briefData[briefService];
       const extra = briefNotes.value.trim();
-      return 'Hello SD Cares Enterprises,\n\nI would like to discuss a project.\nService: '+data.label+'\nGoal: '+briefGoal+'\nPotential scope: '+data.scope+(extra?'\nContext: '+extra:'')+'\n\nPlease share next steps and a tailored quotation.\nThank you.';
+      return 'Hello SD Cares Enterprises,\n\nI would like to discuss a project.\nService: '+data.label+'\nGoal: '+briefGoal+'\nPotential scope: '+relevantBriefScope()+(extra?'\nContext: '+extra:'')+'\n\nPlease share next steps and a tailored quotation.\nThank you.';
     }
     function updateBrief() {
       const data = briefData[briefService];
       document.getElementById('briefIndex').innerHTML = data.number + '<span>/04</span>';
-      document.getElementById('briefScope').textContent = data.scope;
+      document.getElementById('briefScope').textContent = relevantBriefScope();
       briefEmail.href = 'mailto:support@goprosms.in?subject='+encodeURIComponent('Project enquiry – '+data.label)+'&body='+encodeURIComponent(buildBrief());
       document.querySelectorAll('[data-service]').forEach(btn=>{const on=btn.dataset.service===briefService;btn.classList.toggle('is-selected',on);btn.setAttribute('aria-pressed',String(on));});
       document.querySelectorAll('[data-goal]').forEach(btn=>{const on=btn.dataset.goal===briefGoal;btn.classList.toggle('is-selected',on);btn.setAttribute('aria-pressed',String(on));});
+      document.querySelectorAll('[data-hero-intent]').forEach(btn=>{const preset=heroIntentMap[btn.dataset.heroIntent];const on=!!preset&&preset.service===briefService&&preset.goal===briefGoal;btn.setAttribute('aria-pressed',String(on));});
     }
-    document.getElementById('serviceOptions').addEventListener('click',e=>{const btn=e.target.closest('[data-service]');if(btn&&briefData[btn.dataset.service]){briefService=btn.dataset.service;updateBrief();}});
-    document.getElementById('goalOptions').addEventListener('click',e=>{const btn=e.target.closest('[data-goal]');if(btn){briefGoal=btn.dataset.goal;updateBrief();}});
+    document.getElementById('serviceOptions').addEventListener('click',e=>{const btn=e.target.closest('[data-service]');if(btn&&briefData[btn.dataset.service]){briefService=btn.dataset.service;updateBrief();document.getElementById('heroIntentFeedback').textContent='Project brief updated.';}});
+    document.getElementById('goalOptions').addEventListener('click',e=>{const btn=e.target.closest('[data-goal]');if(btn){briefGoal=btn.dataset.goal;updateBrief();document.getElementById('heroIntentFeedback').textContent='Project brief updated.';}});
+    document.getElementById('heroIntents').addEventListener('click',e=>{
+      const btn=e.target.closest('[data-hero-intent]');const intent=btn&&heroIntentMap[btn.dataset.heroIntent];if(!intent)return;
+      briefService=intent.service;briefGoal=intent.goal;updateBrief();
+      document.getElementById('heroIntentFeedback').textContent=intent.feedback;
+      const panel=document.getElementById('projectStarter');panel.classList.remove('brief-update');void panel.offsetWidth;panel.classList.add('brief-update');
+      if(window.matchMedia('(max-width: 740px)').matches){panel.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+    });
     briefNotes.addEventListener('input',updateBrief);
     document.getElementById('briefPortfolio').addEventListener('click',()=>{searchInput.value='';quickFilter(briefData[briefService].category);});
     document.getElementById('briefCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(buildBrief());briefFeedback.textContent='Brief copied. You can paste it into an email or message.';}catch{briefFeedback.textContent='Copy unavailable. Use Send my brief to open your email app.';}});
