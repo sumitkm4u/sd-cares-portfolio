@@ -408,7 +408,7 @@
     .showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
     .showcase-card{border:1px solid var(--border);background:#fff;display:flex;flex-direction:column;min-width:0;transition:border-color .18s,transform .18s}
     .showcase-card:hover{transform:translateY(-3px);border-color:#a9253c}.showcase-image{display:block;position:relative;aspect-ratio:1.9;background:#efeeeb;border-bottom:1px solid var(--border);overflow:hidden}
-    .showcase-image img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}.showcase-image:hover img{transform:scale(1.025)}
+    .showcase-image img{width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .3s}.showcase-image:hover img{transform:scale(1.025)}
     .showcase-body{padding:17px 18px;display:flex;flex-direction:column;flex:1;gap:9px}
     .showcase-kicker{font-size:.68rem;font-weight:750;color:var(--primary-dark);letter-spacing:.035em;display:block}
     .showcase-body h3{font-size:1.14rem;line-height:1.3;letter-spacing:-.025em}.showcase-body p{font-size:.84rem;line-height:1.6;color:var(--ink-soft);flex:1}
@@ -467,7 +467,7 @@
       <div class="nav-actions">
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">☰ Menu</button>
         <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn">Copy Email</button>
-        <a href="#projectStarter" class="btn btn-primary">Request Quote</a>
+        <a href="#projectStarter" class="btn btn-primary" data-project-mode>Request Quote</a>
       </div>
     </div>
   </header>
@@ -480,7 +480,7 @@
           <p class="studio-kicker"><span></span> Independent web &amp; software studio · Ghaziabad, India</p>
           <h1 aria-label="Websites built for business."><span class="headline-line"><span>Websites built</span></span> <span class="headline-line"><span>for <em>business.</em></span></span></h1>
           <p class="studio-lead">We design and redesign websites, build online stores and custom business software, and automate everyday workflows. Work directly with our development team, from brief to launch.</p>
-          <div class="studio-hero-actions"><a class="studio-primary" href="https://wa.me/917827788903?text=Hello%20SD%20Cares%20Enterprises%2C%20I%20would%20like%20to%20discuss%20a%20project." data-quick-chat target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a><a class="studio-secondary" href="#projectStarter" id="startBrief">Request a quote <span aria-hidden="true">↓</span></a></div><a class="hero-work-link" href="#selectedWork">See our real project work before you decide <span aria-hidden="true">↓</span></a>
+          <div class="studio-hero-actions"><a class="studio-primary" href="https://wa.me/917827788903?text=Hello%20SD%20Cares%20Enterprises%2C%20I%20would%20like%20to%20discuss%20a%20project." data-quick-chat target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a><a class="studio-secondary" href="#projectStarter" id="startBrief" data-project-mode>Request a quote <span aria-hidden="true">↓</span></a></div><a class="hero-work-link" href="#selectedWork">See our real project work before you decide <span aria-hidden="true">↓</span></a>
           <div class="studio-proof" aria-label="About our studio"><div><strong>6+</strong><span>Years of experience</span></div><div><strong>3–5</strong><span>Development team</span></div><div><strong>India</strong><span>Remote delivery worldwide</span></div></div>
         </div>
         <div class="studio-demo" aria-labelledby="studioDemoTitle">
@@ -590,7 +590,7 @@
     </div></section>
     <section class="section project-brief-section" id="briefSection">
       <div class="container brief-section-grid">
-        <div class="brief-section-copy"><p class="work-eyebrow">/ LET'S BUILD</p><h2>Get a tailored project quote.</h2><p>Choose your service, share a few details and send the brief directly to our development team. We will discuss scope, timing and costs before you decide to proceed.</p><div class="brief-guide"><div><b>01</b><span>Choose a service and goal.</span></div><div><b>02</b><span>Add your website, budget and target timing if known.</span></div><div><b>03</b><span>Continue on WhatsApp or email. You can edit your message before sending.</span></div></div><a href="#selectedWork" class="text-link">Review relevant project examples ↗</a><div class="brief-trust"><strong>Talk directly to our team.</strong><span>3–5 development-team staff · 6+ years of experience · India-based delivery</span></div></div>
+        <div class="brief-section-copy"><p class="work-eyebrow">/ LET'S BUILD</p><h2 id="briefIntroTitle">Get a tailored project quote.</h2><p id="briefIntroText">Choose your service, share a few details and send the brief directly to our development team. We will discuss scope, timing and costs before you decide to proceed.</p><div class="brief-guide"><div><b>01</b><span id="briefGuide1">Choose a service and goal.</span></div><div><b>02</b><span id="briefGuide2">Add your website, budget and target timing if known.</span></div><div><b>03</b><span id="briefGuide3">Continue on WhatsApp or email. You can edit your message before sending.</span></div></div><a href="#selectedWork" class="text-link">Review relevant project examples ↗</a><div class="brief-trust"><strong>Talk directly to our team.</strong><span>3–5 development-team staff · 6+ years of experience · India-based delivery</span></div></div>
         <section class="brief-studio" id="projectStarter" aria-labelledby="briefTitle">
           <div class="brief-mode" role="group" aria-label="Choose enquiry type"><button type="button" id="modeProject" aria-pressed="true">Project quote</button><button type="button" id="modeReview" aria-pressed="false">Free website review</button></div><div class="brief-top"><div><span class="brief-kicker"><span class="brief-live-dot" aria-hidden="true"></span> INTERACTIVE PROJECT BUILDER</span><h2 id="briefTitle" tabindex="-1">Tell us about your project</h2><p class="brief-subtitle">Shape a brief, then share it when you’re ready.</p></div><div class="brief-index" id="briefIndex" aria-hidden="true">01<span>/04</span></div></div>
           <fieldset class="brief-field" id="briefServiceField"><legend>01 / Choose a service</legend><div class="brief-choices" id="serviceOptions">
@@ -762,7 +762,7 @@
             <p>Start with your requirements. We can review your requirements and share a tailored scope and quotation.</p>
           </div>
           <div class="cta-actions">
-            <a href="#projectStarter" class="btn btn-white">Request a project quote</a><a href="https://wa.me/917827788903" target="_blank" rel="noopener" data-quick-chat class="btn btn-glass">Chat on WhatsApp ↗</a>
+            <a href="#projectStarter" class="btn btn-white" data-project-mode>Request a project quote</a><a href="https://wa.me/917827788903" target="_blank" rel="noopener" data-quick-chat class="btn btn-glass">Chat on WhatsApp ↗</a>
             <a href="https://goprosms.in" target="_blank" rel="noopener" class="btn btn-glass">Explore GoProSms.in ↗</a>
             <button type="button" class="btn btn-glass" data-open-payment aria-haspopup="dialog">Make a payment</button>
           </div>
@@ -805,7 +805,7 @@
       </div>
     </section>
   </main>
-  <nav class="mobile-enquiry" aria-label="Quick project enquiries"><a href="#projectStarter" class="mobile-quote">Get a quote</a><a href="https://wa.me/917827788903" data-quick-chat target="_blank" rel="noopener" class="mobile-whatsapp">WhatsApp <span aria-hidden="true">↗</span></a></nav>
+  <nav class="mobile-enquiry" aria-label="Quick project enquiries"><a href="#projectStarter" class="mobile-quote" data-project-mode>Get a quote</a><a href="https://wa.me/917827788903" data-quick-chat target="_blank" rel="noopener" class="mobile-whatsapp">WhatsApp <span aria-hidden="true">↗</span></a></nav>
 
   <dialog class="project-dialog" id="projectDialog" aria-labelledby="projectTitle">
     <div class="dialog-top"><span>Project overview</span><button class="dialog-close" type="button" id="dialogClose" aria-label="Close project details">×</button></div>
@@ -1062,12 +1062,17 @@
       const review=briefMode==='review',data=briefData[briefService];
       document.getElementById('briefIndex').innerHTML=review?'3<span>POINT</span>':data.number+'<span>/04</span>';
       document.getElementById('briefTitle').textContent=review?'Request your free review':'Tell us about your project';
+      document.getElementById('briefIntroTitle').textContent=review?'Find out what your website needs.':'Get a tailored project quote.';
+      document.getElementById('briefIntroText').textContent=review?'Send your public site and any concern to our team for a free 3-point review. No payment or account access is needed.':'Choose your service, share a few details and send the brief directly to our development team. We will discuss scope, timing and costs before you decide to proceed.';
+      document.getElementById('briefGuide1').textContent=review?'Share the public website URL.':'Choose a service and goal.';
+      document.getElementById('briefGuide2').textContent=review?'Tell us what you are concerned about, if known.':'Add your website, budget and target timing if known.';
+      document.getElementById('briefGuide3').textContent=review?'Open your editable request in WhatsApp or email.':'Continue on WhatsApp or email. You can edit your message before sending.';
       document.getElementById('briefServiceField').hidden=review;document.getElementById('briefGoalField').hidden=review;
       document.getElementById('briefBudgetField').hidden=review;document.getElementById('briefTimingField').hidden=review;
       document.getElementById('briefScope').textContent=review?'Mobile experience · Enquiry journey · Search foundations':relevantBriefScope();
       document.getElementById('briefUrlLabel').textContent=review?'Current public website (required)':'Current website (optional)';
       document.getElementById('briefNotesLabel').textContent=review?'What concerns you most? (optional)':'What should we help with? (optional)';
-      briefUrl.required=review;
+      briefUrl.required=review;briefNotes.placeholder=review?'e.g. mobile navigation or enquiry flow':'Pages, features, problems or goals';if(briefFeedback.textContent.startsWith('Add your public website URL')||briefFeedback.textContent.startsWith('Please enter a valid public website'))briefFeedback.textContent='Your message is editable before you send it.';
       document.getElementById('modeProject').setAttribute('aria-pressed',String(!review));document.getElementById('modeReview').setAttribute('aria-pressed',String(review));
       briefEmail.href='mailto:support@goprosms.in?subject='+encodeURIComponent(review?'Free 3-point website review':'Project enquiry – '+data.label)+'&body='+encodeURIComponent(buildBrief());
       briefWhatsApp.href=whatsappBase+encodeURIComponent(buildBrief());
@@ -1080,6 +1085,7 @@
     function validateBrief(event){const value=briefUrl.value.trim();if(briefMode==='review'&&!value){event.preventDefault();briefFeedback.textContent='Add your public website URL before requesting a review.';briefUrl.focus();return false;}if(value){try{const u=new URL(value.includes('://')?value:'https://'+value);if(!['http:','https:'].includes(u.protocol)||!u.hostname.includes('.'))throw Error('Invalid URL');}catch{event.preventDefault();briefFeedback.textContent='Please enter a valid public website address (for example https://yourbusiness.com).';briefUrl.focus();return false;}}return true;}
     briefWhatsApp.addEventListener('click',validateBrief);briefEmail.addEventListener('click',validateBrief);
     document.getElementById('modeProject').addEventListener('click',()=>setBriefMode('project'));document.getElementById('modeReview').addEventListener('click',()=>setBriefMode('review'));
+    document.querySelectorAll('[data-project-mode]').forEach(a=>a.addEventListener('click',()=>setBriefMode('project')));
     document.querySelectorAll('[data-free-review]').forEach(a=>a.addEventListener('click',()=>{setBriefMode('review');}));
     document.querySelectorAll('[data-brief-service]').forEach(a=>a.addEventListener('click',()=>{selectBrief(a.dataset.briefService,a.dataset.briefGoal);}));
     document.getElementById('serviceOptions').addEventListener('click',e=>{const btn=e.target.closest('[data-service]');if(btn&&briefData[btn.dataset.service]){selectBrief(btn.dataset.service,briefGoal);document.getElementById('heroIntentFeedback').textContent='Project brief updated.';}});
@@ -1235,6 +1241,7 @@
     }
     function handleRobotMovement(e){
       if(!canMoveRobot()||e.pointerType==='touch')return;
+      if(e.target instanceof Element && e.target.closest('#projectStarter,.mobile-enquiry,.showcase-links,.offer-card')){if(!robot.classList.contains('docked'))dockRobot(false);return;}
       const now=performance.now(); const elapsed=lastPointerTime?now-lastPointerTime:Infinity;
       const distance=cursorX===null?0:Math.hypot(e.clientX-cursorX,e.clientY-cursorY);
       const speed=Number.isFinite(elapsed)&&elapsed<350?distance/Math.max(10,elapsed):0;
