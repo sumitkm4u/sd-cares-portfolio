@@ -293,6 +293,38 @@
     @media(max-width:760px){.hero.studio-hero{padding-top:36px}.studio-hero-grid,.brief-section-grid{grid-template-columns:1fr;gap:24px;padding-bottom:28px}.studio-hero h1{font-size:clamp(3.45rem,11vw,5.2rem)}.studio-kicker{margin-bottom:15px}.studio-lead{font-size:.92rem;margin-top:18px}.studio-hero-actions{margin-top:19px}.studio-proof{margin-top:23px}.studio-trust{grid-template-columns:1fr 1fr}.studio-trust>div{padding:12px 11px 12px 0}.studio-trust>div:not(:first-child){padding-left:11px}.studio-trust>div:nth-child(2){border-right:0}.studio-trust>div:last-child{grid-column:1/-1;border-top:1px solid #494145;padding-left:0}.project-brief-section{padding:35px 0 26px}.brief-section-grid{padding-bottom:0}.project-brief-section .brief-studio{padding:19px 15px 16px}.studio-demo{max-width:590px}.demo-stage{min-height:0}}
     @media(max-width:430px){.studio-hero h1{font-size:clamp(2.95rem,11.7vw,4rem)}.studio-hero::before{width:4px}.studio-proof{gap:7px}.studio-proof strong{font-size:1.3rem}.studio-proof span{font-size:.62rem}.studio-demo{padding:13px 12px 12px}.demo-top h2{font-size:1.12rem}.browser-mock{padding:9px;min-height:0}.mock-hero{gap:8px;min-height:139px;padding:13px 9px}.mock-art{height:99px}.mock-nav span:last-child{font-size:.49rem}.mock-brand{font-size:.69rem}.mock-bottom>span{font-size:.53rem}.demo-footer{gap:8px}.demo-footer>span{flex-basis:100%}.workflow-demo{padding:10px}.workflow-head{font-size:.52rem}.studio-trust strong{font-size:.85rem}.studio-trust>div>span:last-child,.studio-trust a{font-size:.65rem}}
     @media(prefers-reduced-motion:reduce){.demo-pane{animation:none}.demo-tab,.studio-primary,.studio-secondary{transition:none}}
+
+    /* Hero motion system: reveal, kinetic artwork, cursor light and purposeful demo feedback. */
+    .studio-hero{isolation:isolate;--hero-x:72%;--hero-y:35%;--tilt-x:0px;--tilt-y:0px}
+    .studio-hero::before{z-index:2;height:100%;background:linear-gradient(180deg,#ff526e,#c8102e 42%,#7d071b)}
+    .hero-motion-field{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at var(--hero-x) var(--hero-y),#8c182c45 0,transparent 52%),linear-gradient(120deg,#171719 30%,#27191e 100%);transition:background .3s ease}
+    .hero-motion-field:before{content:"";position:absolute;inset:-1px;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(90deg,transparent 5%,#000 50%,#000)}
+    .hero-motion-field svg{position:absolute;right:-12%;top:-32%;width:85%;height:160%;overflow:visible;opacity:.85;transform:translate(var(--tilt-x),var(--tilt-y));transition:transform .8s cubic-bezier(.2,.75,.2,1)}
+    .hero-orbit-line{fill:none;stroke:#c8102e;stroke-width:1;opacity:.27}.hero-orbit-trace{fill:none;stroke:#ff6681;stroke-width:2;stroke-linecap:round;stroke-dasharray:85 1500;opacity:.82;animation:orbitTrace 9s linear infinite}.hero-orbit-trace:nth-of-type(4){animation-delay:-4s;stroke:#ff9aab;opacity:.55}
+    @keyframes orbitTrace{to{stroke-dashoffset:-1585}}
+    .studio-hero-grid{z-index:1}.studio-trust{position:relative;z-index:1}.studio-demo{box-shadow:0 24px 65px #0006,0 0 0 1px #ffffff19;transition:transform .22s ease,box-shadow .22s ease}
+    .studio-kicker>span{transform-origin:left;animation:heroLine .8s .08s both cubic-bezier(.2,.75,.2,1)}
+    .headline-line{display:block;overflow:hidden;padding-bottom:.105em;margin-bottom:-.105em}.headline-line>span{display:block;animation:headlineReveal .95s both cubic-bezier(.18,.78,.23,1)}.headline-line:nth-of-type(2)>span{animation-delay:.15s}.headline-line:nth-of-type(3)>span{animation-delay:.27s}
+    .headline-line em{position:relative;display:inline-block}.headline-line em::after{content:"";height:3px;position:absolute;bottom:-.018em;left:.04em;right:.05em;background:#ff667f;transform-origin:left;animation:heroLine .75s .9s both cubic-bezier(.2,.75,.2,1)}
+    @keyframes headlineReveal{from{transform:translateY(108%);opacity:.2}to{transform:translateY(0);opacity:1}}@keyframes heroLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes heroRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes demoReveal{from{opacity:0;transform:translate(24px,12px) scale(.97)}to{opacity:1;transform:translate(0,0) scale(1)}}
+    .studio-kicker{animation:heroRise .6s both}.studio-lead{animation:heroRise .75s .43s both}.studio-hero-actions{animation:heroRise .75s .54s both}.studio-proof{animation:heroRise .75s .65s both}.studio-demo{animation:demoReveal .95s .25s both}.studio-trust{animation:heroRise .75s .75s both}
+    .studio-primary{position:relative;overflow:hidden;box-shadow:0 5px 22px #c8102e40}.studio-primary::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 20%,#ffffff27 47%,transparent 72%);transform:translateX(-120%);animation:ctaSweep 7s 2s infinite}.studio-primary:hover span,.studio-secondary:hover span{transform:translate(3px,-2px)}.studio-primary span,.studio-secondary span{transition:transform .22s ease}
+    @keyframes ctaSweep{0%,74%{transform:translateX(-120%)}94%,100%{transform:translateX(120%)}}
+    .demo-live i{box-shadow:0 0 0 0 #c8102e50;animation:demoPulse 2.8s infinite}.demo-toolbar{display:flex;align-items:flex-end;gap:7px;flex-direction:column}.motion-toggle{display:flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:.62rem;font-weight:750;color:#51464b;background:white;border:1px solid #d6cecd;border-radius:3px;min-height:27px;padding:4px 7px;cursor:pointer}.motion-toggle:hover,.motion-toggle:focus-visible{color:var(--primary-dark);border-color:var(--primary)}.motion-toggle svg{width:10px;height:10px;fill:currentColor}.motion-toggle .play-icon{display:none}.motion-toggle[aria-pressed="true"] .pause-icon{display:none}.motion-toggle[aria-pressed="true"] .play-icon{display:inline-block}
+    @keyframes demoPulse{0%,100%{box-shadow:0 0 0 0 #c8102e00}45%{box-shadow:0 0 0 5px #c8102e35}}
+    .mock-art{background:radial-gradient(ellipse at 65% 35%,#652537,#261b21 80%);perspective:400px;isolation:isolate}
+    .art-orbit{animation:artOrbit 7.5s ease-in-out infinite;filter:drop-shadow(0 0 5px #ff668140);border-color:#ffbdca;transform-origin:50% 50%}.art-disc{background:linear-gradient(135deg,#f23354,#a20d25);box-shadow:0 14px 30px #0006,inset 0 1px 1px #ffb0b870;animation:artDisc 5.5s ease-in-out infinite;transform-origin:center}.art-cut{box-shadow:0 10px 18px #0005;animation:artCut 6.5s ease-in-out infinite;transform-origin:50% 60%}.art-square{animation:artSquare 8s ease-in-out infinite;z-index:1}
+    .mock-art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 25%,#ffffff12 50%,transparent 75%);transform:translateX(-120%);animation:artShine 6s 1s infinite}
+    @keyframes artOrbit{0%,100%{transform:translate(-5px,0) scale(.94) rotate(-8deg)}50%{transform:translate(10px,11px) scale(1.18) rotate(12deg)}}@keyframes artDisc{0%,100%{transform:translate(-6px,3px) scale(.93)}50%{transform:translate(10px,-12px) scale(1.12)}}@keyframes artCut{0%,100%{transform:translate(0,0) rotate(-33deg)}50%{transform:translate(10px,-5px) rotate(-15deg)}}@keyframes artSquare{0%,100%{transform:translate(0,0) rotate(-15deg)}50%{transform:translate(-9px,9px) rotate(28deg)}}@keyframes artShine{0%,40%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
+    .mock-hero>div:first-child{animation:heroRise .65s .15s both}.mock-bottom>span{animation:heroRise .52s .35s both}.mock-bottom>span:nth-child(2){animation-delay:.48s}.mock-bottom>span:nth-child(3){animation-delay:.61s}
+    .redesign-view:not([hidden]){animation:heroRise .45s both}.fresh-accent i{animation:artDisc 5.5s ease-in-out infinite}.fresh-accent i:nth-child(2){animation-delay:-2s}.fresh-accent i:nth-child(3){animation:artCut 6.5s -1s ease-in-out infinite}
+    .flow-steps>div{animation:flowNode 4.5s infinite;transition:border-color .2s,background .2s}.flow-steps>div:nth-child(2){animation-delay:1.1s}.flow-steps>div:nth-child(3){animation-delay:2.2s}.flow-steps>div>i{animation:flowArrow 4.5s infinite}.flow-steps>div:nth-child(2)>i{animation-delay:1.1s}.flow-steps>div:nth-child(3)>i{animation-delay:2.2s}
+    @keyframes flowNode{0%,12%,100%{background:#3c353a;border-color:#645058;border-left-color:#ef5571;box-shadow:none}22%,36%{background:#642637;border-color:#ff7890;border-left-color:#ffbdca;box-shadow:0 0 12px #ed597030}49%{background:#3c353a;border-color:#645058;border-left-color:#ef5571;box-shadow:none}}@keyframes flowArrow{0%,12%,49%,100%{opacity:.65;transform:translateX(0)}25%,36%{opacity:1;transform:translateX(3px)}}
+    /* Motion can be paused without hiding content; system reduced-motion wins by default. */
+    .studio-hero.motion-paused *,.studio-hero.motion-paused *::before,.studio-hero.motion-paused *::after{animation:none!important;transition:none!important}.studio-hero.motion-offscreen *,.studio-hero.motion-offscreen *::before,.studio-hero.motion-offscreen *::after{animation-play-state:paused!important}
+    @media(max-width:760px){.hero-motion-field svg{width:145%;top:-10%;right:-50%;height:100%;opacity:.55}.studio-hero h1{font-size:clamp(3.05rem,10.7vw,5.2rem)}.motion-toggle{font-size:.63rem;min-height:32px}.studio-demo{box-shadow:0 16px 38px #0004}}
+    @media(prefers-reduced-motion:reduce){.studio-hero *,.studio-hero *::before,.studio-hero *::after{animation:none!important;transition:none!important}.motion-toggle{display:none}.hero-motion-field svg{transform:none}}
+
     @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eye,.robot-pupil,.robot-head{transition:none}.robot-buddy *{animation:none!important}}
   </style>
 </head>
@@ -329,16 +361,17 @@
 
   <main>
     <section class="hero creative-hero studio-hero" id="start">
+      <div class="hero-motion-field" aria-hidden="true"><svg viewBox="0 0 850 650" preserveAspectRatio="xMidYMid slice"><g transform="rotate(-22 425 325)"><ellipse class="hero-orbit-line" cx="425" cy="325" rx="390" ry="210"/><ellipse class="hero-orbit-line" cx="425" cy="325" rx="330" ry="155"/><ellipse class="hero-orbit-trace" cx="425" cy="325" rx="390" ry="210"/><ellipse class="hero-orbit-trace" cx="425" cy="325" rx="330" ry="155"/></g></svg></div>
       <div class="container studio-hero-grid">
         <div class="studio-hero-copy">
           <p class="studio-kicker"><span></span> INDEPENDENT DEVELOPMENT STUDIO / INDIA</p>
-          <h1>Make the <em>first click</em> count.</h1>
+          <h1 aria-label="Make the first click count."><span class="headline-line"><span>Make the</span></span> <span class="headline-line"><span><em>first click</em></span></span> <span class="headline-line"><span>count.</span></span></h1>
           <p class="studio-lead">SD Cares Enterprises designs, redesigns and develops websites, online stores, custom software and business automations for companies and digital agencies.</p>
           <div class="studio-hero-actions"><a class="studio-primary" href="#projectStarter" id="startBrief">Start a project <span aria-hidden="true">↗</span></a><a class="studio-secondary" href="#selectedWork">Explore real work <span aria-hidden="true">↓</span></a></div>
           <div class="studio-proof" aria-label="About our studio"><div><strong>6+</strong><span>Years of experience</span></div><div><strong>3–5</strong><span>Development team</span></div><div><strong>India</strong><span>Remote delivery worldwide</span></div></div>
         </div>
         <div class="studio-demo" aria-labelledby="studioDemoTitle">
-          <div class="demo-top"><div><span class="demo-live"><i aria-hidden="true"></i> STUDIO PLAYGROUND</span><h2 id="studioDemoTitle">Explore what we can build.</h2></div><span class="demo-counter" aria-hidden="true" id="demoCounter">01 / 03</span></div>
+          <div class="demo-top"><div><span class="demo-live"><i aria-hidden="true"></i> STUDIO PLAYGROUND</span><h2 id="studioDemoTitle">Explore what we can build.</h2></div><div class="demo-toolbar"><span class="demo-counter" aria-hidden="true" id="demoCounter">01 / 03</span><button type="button" class="motion-toggle" id="heroMotionToggle" aria-pressed="false" aria-label="Pause hero animation"><svg class="pause-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="play-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg><span>Pause motion</span></button></div></div>
           <div class="demo-tabs" id="heroIntents" role="group" aria-label="Preview a project type">
             <button type="button" class="demo-tab" data-hero-intent="new" aria-pressed="true">Website</button>
             <button type="button" class="demo-tab" data-hero-intent="redesign" aria-pressed="false">Redesign</button>
@@ -908,6 +941,28 @@
       document.querySelectorAll('[data-redesign-view]').forEach(button=>button.setAttribute('aria-pressed',String(button===toggle)));
       document.querySelectorAll('[data-redesign-pane]').forEach(pane=>pane.hidden=pane.dataset.redesignPane!==toggle.dataset.redesignView);
     });
+    // Motion is decorative only; it does not auto-change the selected service or brief.
+    (() => {
+      const hero=document.getElementById('start'), toggle=document.getElementById('heroMotionToggle');
+      const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+      const fine=matchMedia('(pointer:fine)');
+      let paused=false, frame=0, nextX=72, nextY=35;
+      function pauseMotion(on){
+        paused=on;hero.classList.toggle('motion-paused',on);
+        toggle.setAttribute('aria-pressed',String(on));
+        toggle.setAttribute('aria-label',on?'Play hero animation':'Pause hero animation');
+        toggle.querySelector('span').textContent=on?'Play motion':'Pause motion';
+        if(on){hero.style.setProperty('--hero-x','72%');hero.style.setProperty('--hero-y','35%');hero.style.setProperty('--tilt-x','0px');hero.style.setProperty('--tilt-y','0px');}
+      }
+      toggle.addEventListener('click',()=>pauseMotion(!paused));
+      if('IntersectionObserver' in window){new IntersectionObserver(([entry])=>hero.classList.toggle('motion-offscreen',!entry.isIntersecting),{threshold:0}).observe(hero);}
+      hero.addEventListener('pointermove',e=>{
+        if(paused||reduce.matches||!fine.matches||e.pointerType!=='mouse')return;
+        const rect=hero.getBoundingClientRect();nextX=Math.max(0,Math.min(100,(e.clientX-rect.left)/rect.width*100));nextY=Math.max(0,Math.min(100,(e.clientY-rect.top)/rect.height*100));
+        if(frame)return;frame=requestAnimationFrame(()=>{frame=0;if(paused||reduce.matches)return;hero.style.setProperty('--hero-x',nextX+'%');hero.style.setProperty('--hero-y',nextY+'%');hero.style.setProperty('--tilt-x',(nextX-50)*.28+'px');hero.style.setProperty('--tilt-y',(nextY-50)*.22+'px');});
+      },{passive:true});
+      hero.addEventListener('pointerleave',()=>{hero.style.setProperty('--hero-x','72%');hero.style.setProperty('--hero-y','35%');hero.style.setProperty('--tilt-x','0px');hero.style.setProperty('--tilt-y','0px');});
+    })();
     briefNotes.addEventListener('input',updateBrief);
     document.getElementById('briefPortfolio').addEventListener('click',()=>{searchInput.value='';quickFilter(briefData[briefService].category);});
     document.getElementById('briefCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(buildBrief());briefFeedback.textContent='Brief copied. You can paste it into an email or message.';}catch{briefFeedback.textContent='Copy unavailable. Use Send my brief to open your email app.';}});
