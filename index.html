@@ -65,6 +65,32 @@
     @media(max-width:900px){.gps-grid{grid-template-columns:1fr;gap:24px}.gps-section{padding-block:48px}.gps-copy>p{max-width:64ch}}
     @media(max-width:480px){.gps-demo{padding:16px;min-height:0}.gps-plan{padding:14px}.gps-limits{gap:10px}.gps-limits div{font-size:.77rem}.gps-choices{gap:4px}.gps-choice{flex:1;padding:8px 6px}.gps-actions .btn{font-size:.8rem;flex:1}.gps-example{min-height:245px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gps-example.refresh{animation:none}.gps-choice{transition:none}}
+    /* Footer and in-page legal centre */
+    .partner-caption{display:block;color:#ffacb9;font-size:.58rem;font-weight:800;letter-spacing:.09em;line-height:1.4;margin-bottom:3px}
+    footer.site-footer{background:#f5f3f1;border-top:3px solid var(--ink);padding:38px 0 19px;color:var(--ink)}
+    footer.site-footer>.container{display:block}
+    .footer-main{display:grid;grid-template-columns:minmax(200px,1.2fr) minmax(125px,.65fr) minmax(260px,1.15fr);gap:32px;align-items:start;padding-bottom:28px}
+    .footer-main .footer-logo{width:146px;height:auto;margin:0 0 15px}.footer-desc{font-size:.84rem;line-height:1.65;color:var(--ink-soft);max-width:32ch;margin:0 0 15px}
+    .footer-heading{font-size:.67rem;font-weight:800;letter-spacing:.11em;color:var(--primary-dark);margin-bottom:11px}
+    .footer-nav{display:grid;gap:7px;font-size:.84rem;font-weight:650}.footer-nav a:hover,.footer-social a:hover,.footer-legal button:hover,.footer-verify:hover{color:var(--primary-dark);text-decoration:underline;text-underline-offset:3px}
+    .footer-mail{display:inline-block;font-size:.84rem;font-weight:750;color:var(--ink);overflow-wrap:anywhere}.footer-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.footer-actions .footer-copy{border:1px solid var(--border-strong);background:#fff;padding:7px 10px;font-size:.74rem;line-height:1.25}
+    .footer-social{display:flex;gap:7px 11px;flex-wrap:wrap;font-size:.74rem;font-weight:650;color:var(--ink-soft);margin-top:14px}
+    .footer-credentials{display:grid;gap:9px}
+    .footer-credential{display:flex;align-items:center;gap:11px;padding:10px 12px;background:#fff;border:1px solid var(--border);min-width:0}
+    .cred-icon{width:32px;height:32px;flex:none;border:1px solid #ddc8ca;background:var(--primary-soft);display:grid;place-items:center;color:var(--primary-dark);border-radius:4px}.cred-icon svg{width:21px;height:21px}
+    .footer-credential strong{display:block;color:var(--ink);font-size:.83rem;line-height:1.25;font-weight:800;letter-spacing:-.01em}.footer-credential small{display:block;margin-top:4px;font-size:.68rem;color:var(--ink-muted);line-height:1.35}
+    .footer-credential.msme-card{border-left:3px solid var(--primary)}.msme-card .cred-icon{width:42px;height:39px;font-size:.66rem;font-weight:850;letter-spacing:.015em;border-radius:3px}
+    .footer-verify{font-size:.69rem;text-decoration:underline;color:var(--primary-dark);text-underline-offset:2px;font-weight:750;margin-top:4px;display:inline-block}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:start;gap:14px 24px;flex-wrap:wrap;border-top:1px solid var(--border-strong);padding-top:17px}
+    .footer-copyright{color:var(--ink-muted);font-size:.72rem;line-height:1.6}.footer-legal{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:flex-end}
+    .footer-legal button{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.73rem;font-weight:700;text-align:left;padding:3px 0;min-height:27px;cursor:pointer}
+    .policy-dialog{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 40px);padding:0;border:1px solid var(--border-strong);border-top:4px solid var(--primary);border-radius:7px;box-shadow:0 18px 65px #17171935;color:var(--ink);background:#fff;margin:auto;overflow:auto}.policy-dialog::backdrop{background:#171719a6}
+    .policy-head{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:#f7f6f3;border-bottom:1px solid var(--border)}.policy-head p{font-size:.66rem;letter-spacing:.12em;color:var(--primary-dark);font-weight:800}
+    .policy-close{width:35px;height:35px;display:grid;place-items:center;background:#fff;border:1px solid var(--border-strong);color:var(--ink);border-radius:3px;font-size:1.5rem;line-height:1;cursor:pointer}
+    .policy-body{padding:24px 24px 28px}.policy-body h2{font-size:clamp(1.52rem,4vw,2.05rem);line-height:1.2;letter-spacing:-.035em;margin-bottom:7px}.policy-date{font-size:.73rem;color:var(--ink-muted);margin-bottom:18px}.policy-content h3{font-size:.98rem;margin:18px 0 6px;letter-spacing:-.015em}.policy-content p,.policy-content li{font-size:.85rem;color:var(--ink-soft);line-height:1.65;margin-bottom:8px;overflow-wrap:anywhere}.policy-content ul{padding-left:22px}.policy-content a{color:var(--primary-dark);font-weight:750;text-decoration:underline;text-underline-offset:3px}.policy-actions{border-top:1px solid var(--border);margin-top:21px;padding-top:15px;display:flex;justify-content:flex-end}
+    @media(max-width:920px){.footer-main{grid-template-columns:1fr 1fr;gap:25px}.footer-credentials{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}.footer-credentials>.footer-heading{grid-column:1/-1;margin-bottom:0}.footer-credential{gap:8px;align-items:start}}
+    @media(max-width:620px){footer.site-footer{padding:29px 0 16px}.footer-main{grid-template-columns:1fr;gap:24px}.footer-credentials{grid-template-columns:1fr;grid-column:auto}.footer-credential{align-items:center}.footer-bottom{display:grid;gap:10px}.footer-legal{justify-content:flex-start;gap:4px 15px}.footer-nav{grid-template-columns:1fr 1fr;gap:6px}.policy-dialog{width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}.policy-body{padding:19px 17px 22px}.policy-head{padding:10px 17px}}
+    @media(prefers-reduced-motion:reduce){.policy-dialog{scroll-behavior:auto}}
     @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eye,.robot-pupil,.robot-head{transition:none}.robot-buddy *{animation:none!important}}
   </style>
 </head>
@@ -188,8 +214,8 @@
           <article class="stack-card"><span class="stack-code">06 / AUTOMATION</span><h3>Make routine work lighter.</h3><p>Integrate CRM, approved WhatsApp messaging, webhooks, notifications, and AI-assisted workflows where appropriate.</p><div class="stack-tags"><span>n8n</span><span>GoProSMS</span><span>Webhooks</span><span>AI workflows</span></div></article>
         </div>
         <div class="stack-ecosystem">
-          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 14h24l-2 21H10L8 14Z" stroke="currentColor" stroke-width="2"/><path d="M15 14v-4a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m15 25 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Shopify ecosystem</strong><p>Store development, custom themes and commerce integrations.</p></div></div>
-          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="5" y="7" width="30" height="24" rx="6" stroke="currentColor" stroke-width="2"/><path d="M12 31v5l7-5M12 19h.1m7.9 0h.1m7.9 0h.1" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Meta business messaging ecosystem</strong><p>WhatsApp Business API, Instagram and Messenger integrations through eligible channels.</p></div></div>
+          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 14h24l-2 21H10L8 14Z" stroke="currentColor" stroke-width="2"/><path d="M15 14v-4a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m15 25 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="partner-caption">PLATFORM PARTNERSHIP</span><strong>Shopify Partner</strong><p>Store development, custom themes and commerce integrations.</p></div></div>
+          <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="5" y="7" width="30" height="24" rx="6" stroke="currentColor" stroke-width="2"/><path d="M12 31v5l7-5M12 19h.1m7.9 0h.1m7.9 0h.1" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="partner-caption">PLATFORM PARTNERSHIP</span><strong>Meta Partner</strong><p>WhatsApp Business API, Instagram and Messenger integrations through eligible channels.</p></div></div>
         </div>
         <p class="stack-foot">Technology and third-party integrations are selected according to the project scope, account eligibility and platform requirements.</p>
       </div>
@@ -364,13 +390,65 @@
     <div class="dialog-body"><span class="tag" id="projectTag"></span><h2 id="projectTitle"></h2><p id="projectDescription"></p><div class="dialog-url" id="projectUrl"></div><div class="dialog-actions"><a class="btn btn-primary" id="projectVisit" target="_blank" rel="noopener">Visit website ↗</a><a class="btn btn-outline" id="projectInquiry">Request similar project</a></div></div>
   </dialog>
 
-  <footer>
+  <footer class="site-footer" id="footer">
     <div class="container">
-      <div class="footer-brand"><img class="footer-logo" src="./sdc-logo.png" width="250" height="72" alt="SD Cares Enterprises" /></div>
-      <div class="footer-info"><span>Est. 2020 · Web development, commerce &amp; automation</span><a href="mailto:support@goprosms.in">support@goprosms.in</a><span class="footer-registration">MSME / Udyam: <strong>UDYAM-UP-29-0001318</strong></span><button type="button" class="footer-copy" onclick="copyEmail(event)">Copy Email</button><button type="button" class="footer-copy mascot-toggle" id="mascotToggle" aria-pressed="true">Pause bot</button></div>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img class="footer-logo" src="./sdc-logo.png" width="250" height="72" alt="SD Cares Enterprises" />
+          <p class="footer-desc">Established in 2020. Websites, e-commerce, software and automation built around real business requirements.</p>
+          <p class="footer-heading">LET'S WORK TOGETHER</p>
+          <a class="footer-mail" href="mailto:support@goprosms.in">support@goprosms.in</a>
+          <div class="footer-actions"><button type="button" class="footer-copy" onclick="copyEmail(event)">Copy Email</button><button type="button" class="footer-copy mascot-toggle" id="mascotToggle" aria-pressed="true">Pause bot</button></div>
+          <nav class="footer-social" aria-label="Company social profiles"><a href="https://www.linkedin.com/company/sd-cares-enterprises/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.instagram.com/sdcaresenterprises/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/sdcaresenterprisesofficial/" target="_blank" rel="noopener">Facebook ↗</a><a href="https://twitter.com/cares_sd" target="_blank" rel="noopener">X ↗</a><a href="https://www.youtube.com/channel/UCKVZAjmE9a_b3OJm-XyAMlQ/featured" target="_blank" rel="noopener">YouTube ↗</a></nav>
+        </div>
+        <div><p class="footer-heading">EXPLORE</p><nav class="footer-nav" aria-label="Footer navigation"><a href="#services">Services</a><a href="#technology">Technology &amp; solutions</a><a href="#portfolio">Selected work</a><a href="#why-us">Why SD Cares</a><a href="#goprosms">GoProSMS Starter</a><a href="#projectStarter">Start a project ↗</a></nav></div>
+        <div class="footer-credentials"><p class="footer-heading">PARTNERSHIPS &amp; REGISTRATION</p>
+          <div class="footer-credential"><div class="cred-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 8h16l-1 13H5L4 8Z M8 8V6a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Shopify Partner</strong><small>Commerce development &amp; integrations</small></div></div>
+          <div class="footer-credential"><div class="cred-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M7 18v3l4-3 M7 11h.1 M12 11h.1 M17 11h.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><div><strong>Meta Partner</strong><small>Business messaging &amp; channel integrations</small></div></div>
+          <div class="footer-credential msme-card"><div class="cred-icon" aria-hidden="true">MSME</div><div><strong>MSME / Udyam registered</strong><small>UDYAM-UP-29-0001318</small><a class="footer-verify" href="https://udyamregistration.gov.in/Udyam_Verify.aspx" target="_blank" rel="noopener">Verify on official portal ↗</a></div></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p class="footer-copyright">© 2026 SD Cares Enterprises · India<br />Independent agency. Platform trademarks belong to their respective owners.</p>
+        <nav class="footer-legal" aria-label="Legal policies">
+          <button type="button" data-policy="privacy" aria-haspopup="dialog">Privacy Policy</button>
+          <button type="button" data-policy="terms" aria-haspopup="dialog">Terms of Service</button>
+          <button type="button" data-policy="refund" aria-haspopup="dialog">Cancellation &amp; Refund</button>
+          <button type="button" data-policy="delivery" aria-haspopup="dialog">Delivery &amp; Support</button>
+          <button type="button" data-policy="cookies" aria-haspopup="dialog">Cookies &amp; Third Parties</button>
+        </nav>
+      </div>
     </div>
   </footer>
-
+  <dialog class="policy-dialog" id="policyDialog" aria-labelledby="policyTitle">
+    <div class="policy-head"><p>SD CARES ENTERPRISES / LEGAL</p><button type="button" class="policy-close" id="policyClose" aria-label="Close policy">×</button></div>
+    <div class="policy-body"><h2 id="policyTitle"></h2><p class="policy-date">Effective: 26 December 2026 · Applies to this portfolio and SD Cares project enquiries.</p><div class="policy-content" id="policyContent"></div><div class="policy-actions"><button type="button" class="btn btn-outline" id="policyDone">Close</button></div></div>
+  </dialog>
+  <template id="policy-privacy"><p>SD Cares Enterprises ("SD Cares", "we", "us") operates this informational development portfolio. This policy explains how personal information relating to this page and service enquiries is handled.</p>
+    <h3>Information and purpose</h3><ul><li>This page has no account registration, checkout or server-side enquiry form. The project builder prepares a brief in your browser. It is not sent automatically; the Send my brief button opens your own email application. Copy buttons use the clipboard only at your request.</li><li>If you email us, we receive information you voluntarily provide, such as your name, work contact details, organisation, project requirements and correspondence. We use it to understand the requested service, provide quotations, communicate, perform agreed work and maintain necessary business records.</li><li>Where a separate service agreement requires billing records, we use the necessary information for payment, invoicing, accounting and legal obligations. Do not send passwords, payment-card details, Aadhaar data or unnecessary personal information through this portfolio.</li></ul>
+    <h3>Sharing, hosting and retention</h3><p>GitHub Pages hosts the public site; GitHub records visitor IP addresses for security. Google Fonts and Google favicon requests may receive standard network information such as IP address and browser details. Email services and relevant service providers may process information needed for the purpose described above. External sites have their own terms and privacy policies. Information may be disclosed when required by law or to fulfil an agreed service through necessary authorised providers. We retain enquiry and contract information as reasonably needed for those purposes and applicable legal recordkeeping, then delete or de-identify it when no longer required.</p>
+    <h3>Security, choices and rights</h3><p>We aim to limit access to information to people who need it for the stated purpose and use reasonable safeguards. No online transmission or storage method is completely secure. Subject to applicable law, you may request access, correction, erasure or withdrawal of consent, or raise a grievance about the use of your personal information. Withdrawal does not affect prior lawful processing or information necessary to meet legal obligations. This portfolio is for business enquiries, not directed to children. Please contact us if information relating to a child has been submitted.</p>
+    <h3>Privacy and grievance contact</h3><p>For privacy requests or complaints, email <a href="mailto:support@goprosms.in?subject=Privacy%20request%20or%20grievance">support@goprosms.in</a> with the relevant enquiry reference. We will review requests in accordance with applicable Indian law, including relevant data protection provisions as they come into force. You may also use the applicable regulatory or legal remedies. This policy does not govern separate GoProSMS account processing or a client's deployed website; review the relevant product or project terms.</p>
+  </template>
+  <template id="policy-terms"><p>This portfolio provides information about the services of SD Cares Enterprises. It is not an online checkout or an automatic contract for development work.</p>
+    <h3>Enquiries and agreements</h3><p>Project scope, prices, taxes, payment milestones, dependencies, delivery dates, acceptance, maintenance, ownership and other terms must be agreed in writing for each engagement. Examples, starting prices and indicative timelines are informational and do not constitute a guaranteed quotation or delivery commitment.</p>
+    <h3>Client responsibilities and third-party services</h3><p>Clients should provide accurate requirements and the rights to supplied content, assets and data, and cooperate on timely approvals. Hosting, domains, paid licences, payment gateways, WhatsApp and other connected platforms can have separate charges, eligibility, availability and policies. Their trademarks and content belong to their respective owners. Platform partnership status is not a guarantee of approval, platform performance or endorsement of a specific project.</p>
+    <h3>Intellectual property and permitted use</h3><p>Portfolio presentation, branding and original content belong to SD Cares or the respective rights holders. Visitors may browse and use the page for legitimate business enquiries. Do not misuse the site, impersonate another person, violate third-party rights or interfere with its operation. Project code, design files, licences, source access and intellectual property transfer are determined by the written service agreement.</p>
+    <h3>Liability and applicable law</h3><p>We aim to keep this information accurate, but links, third-party availability and platform policies may change. Project warranties, support, liability and remedies are governed by the agreed contract and applicable law. Nothing here restricts rights or remedies that cannot lawfully be excluded. These site terms are governed by the laws of India, subject to applicable consumer and other mandatory protections. For disputes or complaints, please first contact <a href="mailto:support@goprosms.in?subject=Service%20grievance">support@goprosms.in</a>; this does not limit access to competent courts, applicable consumer fora or other lawful remedies.</p>
+  </template>
+  <template id="policy-refund"><p>SD Cares provides custom development and related services. This portfolio does not collect payments or process orders; payment and cancellation terms will be stated in the written project quotation or agreement before payment.</p>
+    <h3>Cancellation before or during a project</h3><p>To cancel or change an agreed engagement, email us with your project reference. We will assess the request according to the agreed milestones, completed or accepted work, documented costs incurred and any contractual cancellation terms. Changes to scope may require a revised quotation and approval.</p>
+    <h3>Refunds and disputes</h3><p>Any eligible refund will be determined under the written agreement and applicable law. We will not exclude statutory remedies for deficient services or otherwise override mandatory consumer protection rights. Where a refund is due, the amount, reason, applicable processing method and timing will be communicated in writing, subject to any legally required period. Third-party licences or provider charges are subject to their own refund terms and applicable law.</p>
+    <h3>How to ask</h3><p>Contact <a href="mailto:support@goprosms.in?subject=Cancellation%20or%20refund%20request">support@goprosms.in</a> with your project or invoice reference and the reason for the request. Never send full card numbers, OTPs or payment credentials. Separate GoProSMS subscriptions and transactions are subject to their own product terms.</p>
+  </template>
+  <template id="policy-delivery"><p>Development work is delivered digitally through mutually agreed milestones. This portfolio does not sell physical goods or process shipments.</p>
+    <h3>Project planning and delivery</h3><p>We agree the scope, delivery method, target schedule, payment milestones, testing, acceptance criteria and responsibilities in the quotation or service agreement. Dates depend on the agreed requirements, content, access and client approvals.</p>
+    <h3>Handover, hosting and maintenance</h3><p>Handover deliverables and any hosting, security updates, defect correction, maintenance or support period are defined in the project agreement. Third-party software, hosting, domain or platform fees and renewals are separate unless included in the accepted quotation. Changes after acceptance and new work may be scoped and priced separately.</p>
+    <h3>Support</h3><p>For questions about delivery, a defect, an invoice or support coverage, contact <a href="mailto:support@goprosms.in?subject=Project%20support%20request">support@goprosms.in</a> with your project reference and relevant details. Do not share secret credentials in email; agree a secure transfer method when access is necessary.</p>
+  </template>
+  <template id="policy-cookies"><p>This portfolio is a static website. Its own page code does not set analytics or advertising cookies, collect submitted form data on a server, or store robot cursor movements. Interactive controls, demos, filtering and the project builder operate in the browser for the current page session.</p>
+    <h3>Third-party technologies</h3><p>GitHub Pages provides hosting and may log IP addresses and other technical information for security. The page loads fonts from Google Fonts and project favicon images from Google. These requests can disclose normal connection, device or browser information to their respective providers. Third-party services may independently apply their own cookies and processing policies. We do not control those practices.</p>
+    <h3>Your controls</h3><p>You can manage cookies and third-party content through browser settings. Blocking third-party resources may change the appearance or external content, but this portfolio's core enquiry text, navigation and project information remain accessible. Links to social media, GoProSMS, project examples and the official registration portal take you to external services with their own practices. Contact <a href="mailto:support@goprosms.in?subject=Privacy%20and%20cookies">support@goprosms.in</a> with privacy questions.</p>
+  </template>
   <script>
     const projects = [
       { name: "Let's Dress Up", url: "https://letsdressup.com.au", cat: "shopify", label: "Shopify", desc: "Australian fashion & apparel D2C storefront." },
@@ -574,6 +652,20 @@
       const example=document.getElementById('gpsExample');example.classList.remove('refresh');void example.offsetWidth;example.classList.add('refresh');
       pageProgressUpdate();
     });
+    const policyTitles={privacy:'Privacy Policy',terms:'Terms of Service',refund:'Cancellation & Refund Policy',delivery:'Delivery & Support Policy',cookies:'Cookies & Third-party Notice'};
+    const policyDialog=document.getElementById('policyDialog');let policyTrigger=null;
+    document.querySelectorAll('[data-policy]').forEach(button=>button.addEventListener('click',()=>{
+      const key=button.dataset.policy;const template=document.getElementById('policy-'+key);
+      if(!template||!policyTitles[key])return;policyTrigger=button;
+      document.getElementById('policyTitle').textContent=policyTitles[key];
+      document.getElementById('policyContent').replaceChildren(template.content.cloneNode(true));
+      if(!policyDialog.open)policyDialog.showModal();policyDialog.scrollTop=0;
+      document.getElementById('policyClose').focus();
+    }));
+    document.getElementById('policyClose').addEventListener('click',()=>policyDialog.close());
+    document.getElementById('policyDone').addEventListener('click',()=>policyDialog.close());
+    policyDialog.addEventListener('click',event=>{if(event.target===policyDialog){const r=policyDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)policyDialog.close();}});
+    policyDialog.addEventListener('close',()=>{if(policyTrigger){policyTrigger.focus({preventScroll:true});policyTrigger=null;}});
     const robot=document.getElementById('robotBuddy');
     const robotPupils=Array.from(robot.querySelectorAll('.robot-pupil'));
     const robotMouth=document.getElementById('robotMouth');
@@ -595,7 +687,7 @@
     let robotX=dockX(),robotY=dockY(),targetX=robotX,targetY=robotY;
     let cursorX=null,cursorY=null,lastPointerTime=0,robotSpeed=0,slowSince=0,gazeX=0,gazeY=0;
     let robotMood='ready',message='Let’s build!';
-    function canMoveRobot(){return robotEnabled&&!motionPreference.matches&&!touchPreference.matches&&!document.hidden;}
+    function canMoveRobot(){return robotEnabled&&!motionPreference.matches&&!touchPreference.matches&&!document.hidden&&!document.getElementById('policyDialog').open;}
     function setRobotMood(mood,words=robotFaces[mood][1]){
       if(robotMood!==mood){robotMood=mood;robot.dataset.mood=mood;robotMouth.setAttribute('d',robotFaces[mood][0]);robot.classList.remove('blinking');}
       if(message!==words){message=words;robotSpeech.textContent=words;}
