@@ -325,6 +325,81 @@
     @media(max-width:760px){.hero-motion-field svg{width:145%;top:-10%;right:-50%;height:100%;opacity:.55}.studio-hero h1{font-size:clamp(3.05rem,10.7vw,5.2rem)}.motion-toggle{font-size:.63rem;min-height:32px}.studio-demo{box-shadow:0 16px 38px #0004}}
     @media(prefers-reduced-motion:reduce){.studio-hero *,.studio-hero *::before,.studio-hero *::after{animation:none!important;transition:none!important}.motion-toggle{display:none}.hero-motion-field svg{transform:none}}
 
+
+    /* Final editorial finish: strong content hierarchy and restrained kinetic details. */
+    .hero.studio-hero{padding-top:66px;background:#19191b}
+    .studio-hero::before{width:4px;background:var(--primary)}
+    .hero-motion-field{background:radial-gradient(ellipse at var(--hero-x) var(--hero-y),#5b172323 0,transparent 55%),#19191b}
+    .hero-motion-field:before{opacity:.25;mask-image:linear-gradient(90deg,transparent 40%,#000)}
+    .hero-motion-field svg{opacity:.38}
+    .hero-orbit-trace{stroke-width:1.3;opacity:.62;animation-duration:15s}
+    .studio-kicker{font-size:.76rem;letter-spacing:.03em;font-weight:650;color:#ded8db;margin-bottom:21px}
+    .studio-kicker>span{width:18px;height:2px}
+    .studio-hero h1{font-size:clamp(3.15rem,5.0vw,4.85rem);line-height:1.05;letter-spacing:-.056em;font-weight:750}
+    .headline-line em{color:#ff6d82}
+    .headline-line em::after{display:none}
+    .studio-lead{font-size:1rem;color:#dedadd;line-height:1.75;max-width:48ch;margin-top:23px}
+    .studio-hero-actions{margin-top:28px}
+    .studio-primary{box-shadow:none;border-radius:4px}
+    .studio-primary::before{animation:none}
+    .studio-proof{margin-top:30px;padding-top:17px}
+    .studio-proof strong{font-size:1.5rem}
+    .studio-trust .trust-kicker{font-size:.62rem;letter-spacing:.055em;color:#de9aa7}
+    .studio-demo{background:#f9f8f6;border:1px solid #dedbd9;border-top:3px solid var(--primary);border-radius:6px;box-shadow:0 20px 45px #0003;padding:20px;animation:demoReveal .72s .15s both}
+    .demo-top h2{font-size:1.15rem;line-height:1.4;font-weight:750;letter-spacing:-.025em}
+    .demo-live{font-size:.61rem;color:#655c60;letter-spacing:.08em}
+    .demo-live i{animation:none;width:6px;height:6px}
+    .demo-tabs{gap:0;border-bottom:1px solid #d2cdca;margin:13px 0 14px}
+    .demo-tab{background:transparent;border:0;border-radius:0;border-bottom:2px solid transparent;color:#635e61}
+    .demo-tab[aria-pressed="true"]{background:transparent;color:#a10e27;border:0;border-bottom:2px solid var(--primary)}
+    .demo-tab:hover{border-color:var(--primary)}
+    .motion-toggle{background:transparent;border-color:#d6d2d0;color:#62595d}
+    .demo-stage{min-height:318px}
+    .demo-browser{border-radius:4px;border-color:#d7d2d0}
+    .mock-hero{background:#222224;min-height:158px;padding:16px 13px}
+    .mock-hero strong{font-size:clamp(1.03rem,1.7vw,1.4rem);line-height:1.16;font-weight:750}
+    .mock-eyebrow{font-size:.52rem;letter-spacing:.06em}
+    .mock-bottom>span{color:#635c5e;font-weight:650}
+    .product-preview{background:#333235;position:relative;height:132px;border:0;overflow:hidden;isolation:isolate}
+    .product-preview::after{animation:none;background:none}
+    .preview-desktop{position:absolute;left:6%;top:14%;width:83%;height:69%;background:#fff;border:1px solid #aaa2a4;border-radius:3px;overflow:hidden;box-shadow:0 9px 16px #0005;animation:deviceDrift 7s ease-in-out infinite}
+    .preview-bar{height:13%;background:#e4e0df;display:flex;align-items:center;gap:2px;padding:0 5px}
+    .preview-bar>i{height:3px;width:3px;border-radius:50%;background:#b2a9a9}
+    .preview-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:5%;padding:6% 5% 4%;height:70%}
+    .preview-lines{display:grid;align-content:center;gap:4px}
+    .preview-lines>i{width:30%;height:3px;background:#c8102e}
+    .preview-lines>b{height:3px;background:#999396;width:100%}
+    .preview-lines>b:nth-of-type(2){width:85%}
+    .preview-lines>b:nth-of-type(3){width:65%}
+    .preview-lines>em{width:61%;height:7px;background:#b9112d;border-radius:1px}
+    .preview-image{background:#76343f;overflow:hidden;min-height:0}
+    .preview-image svg{height:100%;width:100%}
+    .preview-columns{display:flex;gap:5%;padding:0 5%}
+    .preview-columns>i{width:30%;height:4px;background:#d8d2d0}
+    .preview-phone{position:absolute;width:27%;height:70%;right:3%;bottom:6%;border:3px solid #211f20;border-radius:7px;background:#fff;box-shadow:0 7px 12px #0006;padding:4px;display:flex;flex-direction:column;gap:4px;animation:phoneDrift 7s ease-in-out infinite}
+    .preview-phone>span{height:2px;background:#302b2c;width:25%;margin:0 auto}
+    .preview-phone>i{background:#76343f;height:45%;flex:0 0 45%;background-image:linear-gradient(135deg,transparent 44%,#d5acb2 45%,#d5acb2 47%,transparent 48%)}
+    .preview-phone>b{height:3px;width:100%;background:#aaa4a4}
+    .preview-phone>b:nth-of-type(2){width:76%}
+    .preview-phone>em{height:6px;background:#c8102e;width:65%}
+    @keyframes deviceDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    @keyframes phoneDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+    .demo-note{padding:13px 0;border-bottom:1px solid #ddd7d5}
+    .demo-footer>span{font-size:.68rem}
+    .demo-footer>a{white-space:normal}
+    .fresh-accent{opacity:.6}
+    .fresh-accent i{animation:none}
+    .flow-steps>div{animation-duration:6s}.flow-steps>div>i{animation-duration:6s}
+    .section-header h2,.brief-section-copy h2{letter-spacing:-.038em}
+    .section-header p{max-width:62ch}
+    .service-card,.stack-card{border-top-width:2px}
+    .service-body h3{font-weight:750}
+    .robot-buddy{opacity:.85}.robot-buddy .robot-speech{font-size:.65rem}
+    .robot-buddy:not([data-mood="sleep"]):not([data-mood="slow"]) .robot-speech{display:none}
+    @media(max-width:1020px){.hero.studio-hero{padding-top:44px}.studio-hero h1{font-size:clamp(2.85rem,5.3vw,4.3rem)}.studio-demo{padding:15px}.demo-stage{min-height:295px}}
+    @media(max-width:760px){.hero.studio-hero{padding-top:35px}.studio-hero h1{font-size:clamp(2.85rem,9vw,4.3rem)}.studio-lead{margin-top:16px;font-size:.92rem}.studio-hero-actions{margin-top:20px}.studio-proof{margin-top:22px}.studio-demo{padding:14px}.demo-stage{min-height:0}.product-preview{height:112px}}
+    @media(max-width:430px){.studio-hero h1{font-size:clamp(2.38rem,9.5vw,3.25rem)}.studio-kicker{font-size:.7rem}.studio-hero::before{width:3px}.demo-top h2{font-size:1.03rem}.mock-hero{min-height:140px;padding:10px}.product-preview{height:96px}.preview-lines{gap:3px}.preview-phone{padding:3px;gap:3px}}
+
     @media(pointer:coarse){.robot-buddy,.mascot-toggle{display:none}}@media(prefers-reduced-motion:reduce){.page-progress-fill,.robot-speech,.robot-eye,.robot-pupil,.robot-head{transition:none}.robot-buddy *{animation:none!important}}
   </style>
 </head>
@@ -364,14 +439,14 @@
       <div class="hero-motion-field" aria-hidden="true"><svg viewBox="0 0 850 650" preserveAspectRatio="xMidYMid slice"><g transform="rotate(-22 425 325)"><ellipse class="hero-orbit-line" cx="425" cy="325" rx="390" ry="210"/><ellipse class="hero-orbit-line" cx="425" cy="325" rx="330" ry="155"/><ellipse class="hero-orbit-trace" cx="425" cy="325" rx="390" ry="210"/><ellipse class="hero-orbit-trace" cx="425" cy="325" rx="330" ry="155"/></g></svg></div>
       <div class="container studio-hero-grid">
         <div class="studio-hero-copy">
-          <p class="studio-kicker"><span></span> INDEPENDENT DEVELOPMENT STUDIO / INDIA</p>
-          <h1 aria-label="Make the first click count."><span class="headline-line"><span>Make the</span></span> <span class="headline-line"><span><em>first click</em></span></span> <span class="headline-line"><span>count.</span></span></h1>
-          <p class="studio-lead">SD Cares Enterprises designs, redesigns and develops websites, online stores, custom software and business automations for companies and digital agencies.</p>
+          <p class="studio-kicker"><span></span> Independent web &amp; software studio · India</p>
+          <h1 aria-label="Websites built for business."><span class="headline-line"><span>Websites built</span></span> <span class="headline-line"><span>for <em>business.</em></span></span></h1>
+          <p class="studio-lead">We design and redesign websites, build online stores and custom business software, and automate everyday workflows. Work directly with our development team, from brief to launch.</p>
           <div class="studio-hero-actions"><a class="studio-primary" href="#projectStarter" id="startBrief">Start a project <span aria-hidden="true">↗</span></a><a class="studio-secondary" href="#selectedWork">Explore real work <span aria-hidden="true">↓</span></a></div>
           <div class="studio-proof" aria-label="About our studio"><div><strong>6+</strong><span>Years of experience</span></div><div><strong>3–5</strong><span>Development team</span></div><div><strong>India</strong><span>Remote delivery worldwide</span></div></div>
         </div>
         <div class="studio-demo" aria-labelledby="studioDemoTitle">
-          <div class="demo-top"><div><span class="demo-live"><i aria-hidden="true"></i> STUDIO PLAYGROUND</span><h2 id="studioDemoTitle">Explore what we can build.</h2></div><div class="demo-toolbar"><span class="demo-counter" aria-hidden="true" id="demoCounter">01 / 03</span><button type="button" class="motion-toggle" id="heroMotionToggle" aria-pressed="false" aria-label="Pause hero animation"><svg class="pause-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="play-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg><span>Pause motion</span></button></div></div>
+          <div class="demo-top"><div><span class="demo-live"><i aria-hidden="true"></i> INTERACTIVE WORKBENCH</span><h2 id="studioDemoTitle">See the difference design makes.</h2></div><div class="demo-toolbar"><span class="demo-counter" aria-hidden="true" id="demoCounter">01 / 03</span><button type="button" class="motion-toggle" id="heroMotionToggle" aria-pressed="false" aria-label="Pause hero animation"><svg class="pause-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="play-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg><span>Pause motion</span></button></div></div>
           <div class="demo-tabs" id="heroIntents" role="group" aria-label="Preview a project type">
             <button type="button" class="demo-tab" data-hero-intent="new" aria-pressed="true">Website</button>
             <button type="button" class="demo-tab" data-hero-intent="redesign" aria-pressed="false">Redesign</button>
@@ -380,9 +455,9 @@
           <div class="demo-stage">
             <div class="demo-pane" data-demo-pane="new">
               <div class="demo-browser" aria-label="Illustrative website design concept"><div class="browser-bar"><span class="browser-pips" aria-hidden="true">● ● ●</span><span>your-business.example</span><span>↗</span></div>
-                <div class="browser-mock"><div class="mock-nav"><span class="mock-brand">YOUR BRAND<span>.</span></span><span>About &nbsp; Services &nbsp; Contact</span></div><div class="mock-hero"><div><span class="mock-eyebrow">WEBSITE CONCEPT</span><strong>Turn interest<br/>into action.</strong><i class="mock-cta">Explore services ↗</i></div><div class="mock-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-disc"></div><div class="art-cut"></div><div class="art-square"></div></div></div><div class="mock-bottom"><span>01 / Clear message</span><span>02 / Easy navigation</span><span>03 / Enquiry path</span></div></div>
+                <div class="browser-mock"><div class="mock-nav"><span class="mock-brand">STUDIO<span> / </span>DEMO</span><span>About &nbsp; Services &nbsp; Contact</span></div><div class="mock-hero"><div><span class="mock-eyebrow">BUSINESS WEBSITE</span><strong>Make it easy<br/>to get in touch.</strong><i class="mock-cta">View our services ↗</i></div><div class="mock-art product-preview" aria-hidden="true"><div class="preview-desktop"><span class="preview-bar"><i></i><i></i><i></i></span><div class="preview-layout"><div class="preview-lines"><i></i><b></b><b></b><b></b><em></em></div><div class="preview-image"><svg viewBox="0 0 120 90" preserveAspectRatio="xMidYMid slice"><path d="M3 80V39L39 18V80M39 80V26L81 3V80M81 80V37L115 22V80" fill="none" stroke="#f3e9e8" stroke-width="2"/><path d="M9 52l24-14m-24 25l24-14m-24 25l24-14m12-23l30-16m-30 27l30-16m-30 27l30-16m12-11l22-12m-22 23l22-12m-22 23l22-12" stroke="#ca9da4" stroke-width="1.3"/></svg></div></div><div class="preview-columns"><i></i><i></i><i></i></div></div><div class="preview-phone"><span></span><i></i><b></b><b></b><em></em></div></div></div><div class="mock-bottom"><span>01 / Clear message</span><span>02 / Easy navigation</span><span>03 / Enquiry path</span></div></div>
               </div>
-              <div class="demo-note"><strong>01 · New website</strong><span>Responsive design, content management and a clear route to enquiries.</span></div>
+              <div class="demo-note"><strong>01 · New website</strong><span>Responsive layouts, easy content updates and a clear enquiry path.</span></div>
             </div>
             <div class="demo-pane" data-demo-pane="redesign" hidden>
               <div class="demo-browser" aria-label="Illustrative before and after redesign">
@@ -391,14 +466,14 @@
                 <div class="redesign-view plain-view" data-redesign-pane="before" hidden><div class="plain-title">Welcome to our website</div><div class="plain-menu">HOME &nbsp; | &nbsp; ABOUT &nbsp; | &nbsp; SERVICES &nbsp; | &nbsp; CONTACT</div><div class="plain-lines"><i></i><i></i><i></i><i></i></div><span class="plain-action">Learn more</span></div>
                 <div class="redesign-view fresh-view" data-redesign-pane="after"><span>MODERN EXPERIENCE</span><strong>Clear value.<br/>One next step.</strong><div class="fresh-accent" aria-hidden="true"><i></i><i></i><i></i></div><span class="mock-cta">Request a quote ↗</span></div>
               </div>
-              <div class="demo-note"><strong>02 · Website redesign</strong><span>Switch Before/After to see how hierarchy and calls to action can change.</span></div>
+              <div class="demo-note"><strong>02 · Website redesign</strong><span>Compare the layout before and after a redesign.</span></div>
             </div>
             <div class="demo-pane" data-demo-pane="automation" hidden>
               <div class="workflow-demo" aria-label="Illustrative enquiry automation workflow"><div class="workflow-head"><span>WORKFLOW CONCEPT</span><span class="workflow-status"><i></i> READY TO MAP</span></div><div class="flow-steps"><div><b>01</b><span>Website enquiry<small>Capture details</small></span><i>↘</i></div><div><b>02</b><span>n8n workflow<small>Validate &amp; route</small></span><i>↘</i></div><div><b>03</b><span>CRM + follow-up<small>Notify the right team</small></span><i>✓</i></div></div><div class="workflow-foot">Human review where needed · Provider rules apply</div></div>
-              <div class="demo-note"><strong>03 · Business automation</strong><span>Connect forms, CRM and approved messaging instead of repeating manual steps.</span></div>
+              <div class="demo-note"><strong>03 · Business automation</strong><span>Route incoming enquiries to the right team and reduce repetitive work.</span></div>
             </div>
           </div>
-          <div class="demo-footer"><span id="heroIntentFeedback" aria-live="polite">Illustrative concepts, not client screenshots.</span><a href="#projectStarter">Build this into my brief ↗</a></div>
+          <div class="demo-footer"><span id="heroIntentFeedback" aria-live="polite">Interactive examples, not client projects.</span><a href="#projectStarter">Use this in my project brief ↗</a></div>
         </div>
       </div>
       <div class="container studio-trust">
@@ -409,7 +484,7 @@
     </section>
     <section class="section project-brief-section" id="briefSection">
       <div class="container brief-section-grid">
-        <div class="brief-section-copy"><p class="work-eyebrow">/ LET'S BUILD</p><h2>Tell us what you need.</h2><p>New project, website redesign or automation? Shape a quick brief, then share it with our development team. You get a starting point without committing to a price or timeline.</p><div class="brief-guide"><div><b>01</b><span>Choose a service and goal.</span></div><div><b>02</b><span>Add any business requirements you have.</span></div><div><b>03</b><span>Send or copy your brief for a tailored quotation.</span></div></div><a href="#selectedWork" class="text-link">See our selected project references ↗</a></div>
+        <div class="brief-section-copy"><p class="work-eyebrow">/ LET'S BUILD</p><h2>Start with your requirements.</h2><p>Send us your website, business goals and the features you need. We will discuss requirements, timing and costs before you decide to proceed.</p><div class="brief-guide"><div><b>01</b><span>Choose a service and goal.</span></div><div><b>02</b><span>Add any business requirements you have.</span></div><div><b>03</b><span>Send or copy your brief for a tailored quotation.</span></div></div><a href="#selectedWork" class="text-link">See our selected project references ↗</a></div>
         <section class="brief-studio" id="projectStarter" aria-labelledby="briefTitle">
           <div class="brief-top"><div><span class="brief-kicker"><span class="brief-live-dot" aria-hidden="true"></span> INTERACTIVE PROJECT BUILDER</span><h2 id="briefTitle" tabindex="-1">What are we building?</h2><p class="brief-subtitle">Shape a brief, then share it when you’re ready.</p></div><div class="brief-index" id="briefIndex" aria-hidden="true">01<span>/04</span></div></div>
           <fieldset class="brief-field"><legend>01 / Choose a service</legend><div class="brief-choices" id="serviceOptions">
@@ -428,7 +503,7 @@
     </section>
     <section class="project-process" aria-label="Project delivery process"><div class="container process-grid"><div class="process-heading"><span>THE WAY WE WORK</span><strong>From concept<br />to launch.</strong></div><button type="button" class="process-step selected-stage" data-stage="discover" aria-pressed="true"><span>01 /</span><strong>Discover</strong><small>Goals &amp; requirements</small></button><button type="button" class="process-step" data-stage="design" aria-pressed="false"><span>02 /</span><strong>Design</strong><small>Structure &amp; experience</small></button><button type="button" class="process-step" data-stage="develop" aria-pressed="false"><span>03 /</span><strong>Develop</strong><small>Build &amp; integrate</small></button><button type="button" class="process-step" data-stage="deliver" aria-pressed="false"><span>04 /</span><strong>Deliver</strong><small>Test, launch &amp; support</small></button></div><div class="container process-info"><p id="processDetail" aria-live="polite"><strong>Discover:</strong> We start by understanding your business, users, existing systems, preferred features and project constraints.</p></div></section>
     <section class="section selected-section" id="selectedWork"><div class="container">
-      <div class="section-header selected-heading"><div><p class="work-eyebrow">/ SELECTED REFERENCES</p><h2>Work in the real world.</h2><p>Explore a few of the websites in our portfolio.</p></div><a href="#portfolio" class="text-link">Browse full portfolio ↗</a></div>
+      <div class="section-header selected-heading"><div><p class="work-eyebrow">/ SELECTED REFERENCES</p><h2>Selected client work.</h2><p>Explore a few of the websites in our portfolio.</p></div><a href="#portfolio" class="text-link">Browse full portfolio ↗</a></div>
       <div class="selected-grid"><a class="selected-card" href="https://megaliftlogistics.com" target="_blank" rel="noopener"><div class="selected-number">01 <span>Corporate website</span></div><div class="selected-monogram">ML<span>.</span></div><h3>Megalift Logistics</h3><div class="selected-bottom"><span>Freight &amp; logistics</span><span aria-hidden="true">↗</span></div></a><a class="selected-card" href="https://jalaramayurveda.com" target="_blank" rel="noopener"><div class="selected-number">02 <span>WordPress</span></div><div class="selected-monogram">JA<span>.</span></div><h3>Jalaram Ayurveda</h3><div class="selected-bottom"><span>Healthcare &amp; wellness</span><span aria-hidden="true">↗</span></div></a><a class="selected-card" href="https://cyriljohnmathew.com" target="_blank" rel="noopener"><div class="selected-number">03 <span>Personal portfolio</span></div><div class="selected-monogram">CJM<span>.</span></div><h3>Cyril John Mathew</h3><div class="selected-bottom"><span>Executive profile</span><span aria-hidden="true">↗</span></div></a></div>
     </div></section>
 
@@ -474,14 +549,14 @@
 
     <section class="section stack-section" id="technology" aria-labelledby="stackTitle">
       <div class="container">
-        <div class="stack-intro"><div><p class="work-eyebrow">/ TECHNOLOGY &amp; SOLUTIONS</p><h2 id="stackTitle">Built on the right stack.</h2><p>From fast marketing sites to business-critical applications, we scope the architecture, integrations and user experience around your requirements.</p></div><a href="#projectStarter" class="text-link">Discuss your build ↗</a></div>
+        <div class="stack-intro"><div><p class="work-eyebrow">/ TECHNOLOGY &amp; SOLUTIONS</p><h2 id="stackTitle">Technologies we work with.</h2><p>From fast marketing sites to business-critical applications, we scope the architecture, integrations and user experience around your requirements.</p></div><a href="#projectStarter" class="text-link">Discuss your build ↗</a></div>
         <div class="stack-grid">
-          <article class="stack-card"><span class="stack-code">01 / FRONTEND</span><h3>Interfaces people enjoy using.</h3><p>Responsive dashboards, landing pages, accessible interfaces and custom web applications.</p><div class="stack-tags"><span>React</span><span>Next.js</span><span>JavaScript</span><span>HTML / CSS</span></div></article>
-          <article class="stack-card"><span class="stack-code">02 / BACKEND</span><h3>Business logic that scales.</h3><p>Custom data models, secure authentication, APIs, role-based access and server-side integrations.</p><div class="stack-tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Node.js</span><span>REST APIs</span></div></article>
-          <article class="stack-card"><span class="stack-code">03 / COMMERCE</span><h3>Stores made to sell.</h3><p>Custom storefronts, product catalogs, checkout flows, payments and order-management integrations.</p><div class="stack-tags"><span>Shopify</span><span>WooCommerce</span><span>PrestaShop</span><span>WordPress</span></div></article>
-          <article class="stack-card"><span class="stack-code">04 / ENTERPRISE</span><h3>Connected business systems.</h3><p>Custom ERP, CRM, inventory, reporting, staff portals and workflows with defined permissions.</p><div class="stack-tags"><span>ERP</span><span>CRM</span><span>MySQL</span><span>PostgreSQL</span></div></article>
-          <article class="stack-card"><span class="stack-code">05 / LEARNING</span><h3>Digital learning platforms.</h3><p>LMS and education portals with course libraries, enrollment, assessments, learner dashboards and admin tools.</p><div class="stack-tags"><span>LMS</span><span>EdTech</span><span>Student portals</span><span>Course management</span></div></article>
-          <article class="stack-card"><span class="stack-code">06 / AUTOMATION</span><h3>Make routine work lighter.</h3><p>Integrate CRM, approved WhatsApp messaging, webhooks, notifications, and AI-assisted workflows where appropriate.</p><div class="stack-tags"><span>n8n</span><span>GoProSMS</span><span>Webhooks</span><span>AI workflows</span></div></article>
+          <article class="stack-card"><span class="stack-code">01 / FRONTEND</span><h3>Frontend development.</h3><p>Responsive dashboards, landing pages, accessible interfaces and custom web applications.</p><div class="stack-tags"><span>React</span><span>Next.js</span><span>JavaScript</span><span>HTML / CSS</span></div></article>
+          <article class="stack-card"><span class="stack-code">02 / BACKEND</span><h3>Backend &amp; API development.</h3><p>Custom data models, secure authentication, APIs, role-based access and server-side integrations.</p><div class="stack-tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Node.js</span><span>REST APIs</span></div></article>
+          <article class="stack-card"><span class="stack-code">03 / COMMERCE</span><h3>E-commerce development.</h3><p>Custom storefronts, product catalogs, checkout flows, payments and order-management integrations.</p><div class="stack-tags"><span>Shopify</span><span>WooCommerce</span><span>PrestaShop</span><span>WordPress</span></div></article>
+          <article class="stack-card"><span class="stack-code">04 / ENTERPRISE</span><h3>CRM &amp; enterprise systems.</h3><p>Custom ERP, CRM, inventory, reporting, staff portals and workflows with defined permissions.</p><div class="stack-tags"><span>ERP</span><span>CRM</span><span>MySQL</span><span>PostgreSQL</span></div></article>
+          <article class="stack-card"><span class="stack-code">05 / LEARNING</span><h3>LMS &amp; education platforms.</h3><p>LMS and education portals with course libraries, enrollment, assessments, learner dashboards and admin tools.</p><div class="stack-tags"><span>LMS</span><span>EdTech</span><span>Student portals</span><span>Course management</span></div></article>
+          <article class="stack-card"><span class="stack-code">06 / AUTOMATION</span><h3>Workflow automation.</h3><p>Integrate CRM, approved WhatsApp messaging, webhooks, notifications, and AI-assisted workflows where appropriate.</p><div class="stack-tags"><span>n8n</span><span>GoProSMS</span><span>Webhooks</span><span>AI workflows</span></div></article>
         </div>
         <div class="stack-ecosystem">
           <div class="stack-eco"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 14h24l-2 21H10L8 14Z" stroke="currentColor" stroke-width="2"/><path d="M15 14v-4a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m15 25 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="partner-caption">PLATFORM PARTNERSHIP</span><strong>Shopify Partner</strong><p>Store development, custom themes and commerce integrations.</p></div></div>
@@ -622,7 +697,7 @@
         <div class="cta-banner">
           <div>
             <h2>Have a project in mind?</h2>
-            <p>Tell us what you need. We can review your requirements and share a tailored scope and quotation.</p>
+            <p>Start with your requirements. We can review your requirements and share a tailored scope and quotation.</p>
           </div>
           <div class="cta-actions">
             <a href="mailto:support@goprosms.in?subject=Project%20Brief%20%E2%80%94%20SD%20Cares%20Enterprises" class="btn btn-white">Email: support@goprosms.in</a>
@@ -636,7 +711,7 @@
       <div class="container gps-grid">
         <div class="gps-copy">
           <div class="gps-kicker">BUILT BY SD CARES · GOPROSMS</div>
-          <h2 id="gpsTitle">Conversations that turn into customers.</h2>
+          <h2 id="gpsTitle">Manage customer conversations with GoProSMS.</h2>
           <p>Manage WhatsApp and supported social conversations in one workspace. Start with one person, keep enquiry history together, reply to customers, and organize your next follow-up.</p>
           <div class="gps-plan">
             <div class="gps-price"><div><strong>₹0</strong> <small>/ month</small></div><span>STARTER PLAN</span></div>
@@ -933,7 +1008,7 @@
       briefService=intent.service;briefGoal=intent.goal;updateBrief();document.querySelectorAll('[data-hero-intent]').forEach(tab=>tab.setAttribute('aria-pressed',String(tab===btn)));
       document.querySelectorAll('[data-demo-pane]').forEach(pane=>pane.hidden=pane.dataset.demoPane!==btn.dataset.heroIntent);
       document.getElementById('demoCounter').textContent=({new:'01',redesign:'02',automation:'03'}[btn.dataset.heroIntent]||'01')+' / 03';
-      document.getElementById('heroIntentFeedback').textContent='Brief preset updated. Concept preview only.';
+      document.getElementById('heroIntentFeedback').textContent='Project brief updated. Example preview.';
       const panel=document.getElementById('projectStarter');panel.classList.remove('brief-update');void panel.offsetWidth;panel.classList.add('brief-update');
     });
     document.querySelector('.redesign-controls').addEventListener('click',e=>{
@@ -1025,11 +1100,11 @@
     const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
     const touchPreference=window.matchMedia('(pointer: coarse)');
     const robotFaces={
-      ready:['M31 36 Q36 40 41 36','Let’s build!'],
+      ready:['M31 36 Q36 40 41 36',''],
       curious:['M32 36 Q36 39 40 36',''],
       slow:['M32 37 Q36 35 40 37','Taking it easy…'],
       sleep:['M33 36 Q36 34 39 36 Q36 39 33 36','Zzz…'],
-      excited:['M34 34 Q39 34 39 37 Q39 40 34 38 Z','Whoa!'],
+      excited:['M34 34 Q39 34 39 37 Q39 40 34 38 Z',''],
       happy:['M31 35 Q36 41 41 35','Nice choice!']
     };
     let robotEnabled=true,robotFrame=0,robotTimer=0,robotSleepTimer=0,robotBlinkTimer=0,robotBlinkEnd=0,moodUntil=0;
@@ -1037,7 +1112,7 @@
     const dockX=()=>Math.max(8,window.innerWidth-88),dockY=()=>Math.max(84,window.innerHeight-92);
     let robotX=dockX(),robotY=dockY(),targetX=robotX,targetY=robotY;
     let cursorX=null,cursorY=null,lastPointerTime=0,robotSpeed=0,slowSince=0,gazeX=0,gazeY=0;
-    let robotMood='ready',message='Let’s build!';
+    let robotMood='ready',message='';
     function canMoveRobot(){return robotEnabled&&!motionPreference.matches&&!touchPreference.matches&&!document.hidden&&!document.getElementById('policyDialog').open&&!document.getElementById('paymentDialog').open;}
     function setRobotMood(mood,words=robotFaces[mood][1]){
       if(robotMood!==mood){robotMood=mood;robot.dataset.mood=mood;robotMouth.setAttribute('d',robotFaces[mood][0]);robot.classList.remove('blinking');}
@@ -1084,7 +1159,7 @@
       const speed=Number.isFinite(elapsed)&&elapsed<350?distance/Math.max(10,elapsed):0;
       robotSpeed=robotSpeed*.42+speed*.58;
       const waking=robot.classList.contains('docked');
-      if(waking){robot.classList.remove('docked');slowSince=0;robotSpeed=0;moodUntil=now+450;setRobotMood('happy','Oh, hi!');}
+      if(waking){robot.classList.remove('docked');slowSince=0;robotSpeed=0;moodUntil=now+450;setRobotMood('happy','');}
       cursorX=e.clientX;cursorY=e.clientY;lastPointerTime=now;
       if(!waking&&robotSpeed>1.2){moodUntil=now+850;slowSince=0;setRobotMood('excited');}
       else if(!waking&&robotSpeed<.12){if(!slowSince)slowSince=now;if(now-slowSince>500&&now>moodUntil)setRobotMood('slow');}
@@ -1102,7 +1177,7 @@
       const action=e.target.closest('button,a,[role="tab"]');
       if(!action)return;
       const now=performance.now();moodUntil=now+1100;
-      setRobotMood('happy',action.closest('.brief-studio')?'Great idea!':action.closest('.why-section')?'Good question!':'Nice choice!');
+      setRobotMood('happy','');
       queueRobot();
     },{passive:true});
     function resetRobotMotion(){clearRobotTimers();if(robotFrame)cancelAnimationFrame(robotFrame);robotFrame=0;dockRobot();scheduleBlink();}
